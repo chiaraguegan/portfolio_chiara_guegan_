@@ -4727,3 +4727,60 @@ body:has(.metal-page) #project-dialog [data-project="logo-boco"] .project-visual
 .spread-rome .city-pictures img:first-child { filter:url(#city-detail) saturate(.83); }
 .spread-rome .city-pictures img:nth-child(2) { filter:url(#city-detail) brightness(1.13) saturate(1.07); }
 .spread-rome .city-pictures img:last-child { object-position:50% 55%; filter:contrast(1.08) brightness(1.03); }
+/* Le mur tactile conserve ses papiers et suit une grille régulière. */
+@media (max-width:920px) {
+  .atelier-page .gallery-menu { padding:0 3px; margin:0 auto 12px; justify-content:center; }
+  .atelier-page .gallery-menu nav { width:100%; justify-content:space-evenly; gap:0; flex-wrap:nowrap; }
+  .atelier-page .gallery-menu nav :is(a,button) { padding:0 2px; min-height:46px; font-size:clamp(11px,3.2vw,15px); white-space:nowrap; }
+  .atelier-page .fridge-collage {
+    max-width:620px; margin:auto; padding:8px 3% 36px;
+    grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,5vw,30px) 5%; align-items:center;
+  }
+  .atelier-page .fridge-collage .wall-identity { margin:0; transform:rotate(-1.5deg); padding:17px 6px; }
+  .atelier-page .wall-identity h1 { font-size:clamp(33px,10vw,54px); }
+  .atelier-page .wall-identity strong { font-size:clamp(17px,4.7vw,23px); }
+  .atelier-page .wall-identity p { font-size:clamp(13px,3.45vw,18px); }
+  .atelier-page .wall-identity small { display:block; font-size:clamp(12px,3.2vw,16px); line-height:1.45; }
+  .atelier-page .wall-identity .hero-separator { display:block; font-size:0; }
+  .atelier-page .fridge-collage .photo-strip { order:1; grid-column:1/-1; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); width:96%; padding:5px; gap:4px; transform:rotate(1.5deg); }
+  .atelier-page .photo-strip .photo-slot { aspect-ratio:1; padding:0; min-width:0; }
+  .atelier-page .fridge-collage .color-notes { display:contents; }
+  .atelier-page .color-notes .little-note {
+    order:3; width:100%; max-width:none; margin:0; height:clamp(88px,24vw,138px); min-height:0;
+    aspect-ratio:auto; transform:rotate(-2deg); padding:0; text-align:center;
+  }
+  .atelier-page .color-notes .little-note:is(.sticky-all,.sticky-cv) { order:2; height:clamp(78px,21vw,112px); }
+  .atelier-page .color-notes .little-note:is(.sticky-skills,.sticky-me) { order:4; height:clamp(76px,20vw,108px); }
+  .atelier-page .color-notes .little-note:is(.sticky-montage,.sticky-figma) { order:6; }
+  .atelier-page .color-notes .little-note:is(.sticky-cv,.sticky-contact,.sticky-me,.sticky-figma) { transform:rotate(2deg); }
+  .atelier-page .color-notes .little-note .reference-note-face {
+    display:flex; flex-direction:column; justify-content:center; align-items:center;
+    padding:6px; font-size:clamp(19px,5.4vw,30px); line-height:1; text-align:center; gap:3px;
+  }
+  .atelier-page .color-notes .little-note.sticky-all .reference-note-face { display:block; padding:12px 0 0; }
+  .atelier-page .color-notes .sticky-all b { position:absolute; right:10%; bottom:15%; }
+  .atelier-page .color-notes .little-note:is(.sticky-skills,.sticky-me,.sticky-cv) span { font-size:clamp(20px,5.6vw,32px); }
+  .atelier-page .color-notes .little-note small { font-size:clamp(11px,3vw,15px); margin-top:5px; }
+  .atelier-page .color-notes .little-note.sticky-focus { order:10; transform:rotate(-1deg); height:auto; }
+  .atelier-page .color-notes .little-note.sticky-focus .reference-note-face { display:block; text-align:left; font-size:clamp(17px,4.8vw,26px); padding:12px 8px; }
+  .atelier-page .fridge-collage .fridge-print {
+    order:7; grid-area:auto; width:100%; height:clamp(160px,44vw,275px); margin:0;
+    transform:rotate(-2deg); grid-template-rows:minmax(0,1fr) auto auto;
+  }
+  .atelier-page .fridge-collage .fridge-print:is(.print-arche,.print-kult) { order:5; }
+  .atelier-page .fridge-collage .fridge-print:is(.print-kult,.print-boco,.print-novacook,.print-tregor-cinema) { transform:rotate(2deg); }
+  .atelier-page .fridge-collage .fridge-print span { font-size:clamp(17px,4.8vw,27px); }
+  .atelier-page .fridge-collage .fridge-print small { font-size:clamp(11px,2.9vw,15px); }
+  .atelier-page .fridge-collage .photo-slot:is(.loose-polaroid,.flight-photo) { order:8; grid-area:auto; inset:auto; margin:0; width:95%; height:clamp(160px,44vw,275px); transform:rotate(-3deg); justify-self:center; }
+  .atelier-page .fridge-collage .photo-slot.polaroid-two { transform:rotate(3deg); }
+  body:has(.atelier-page) #project-dialog .dialog-close { width:42px; height:42px; }
+  body:has(.atelier-page) #project-dialog .collection-filters { display:flex; flex-wrap:wrap; gap:6px; }
+  body:has(.atelier-page) #project-dialog .collection-filters button { min-height:40px; flex:auto; }
+}
+
+@media (max-width:920px) {
+  .skip-link:not(:focus) { clip-path:inset(100%); pointer-events:none; }
+  .atelier-page .fridge-collage .fridge-print small { text-wrap:balance; }
+  .atelier-page .fridge-collage .fridge-print img { object-fit:contain; }
+  .atelier-page .fridge-collage :is(.print-arche,.print-cavan,.print-boco,.print-novacook,.print-pollution) img { object-fit:cover; }
+}
