@@ -1,1317 +1,2378 @@
 <!DOCTYPE html>
 
-<!DOCTYPE html>
-
 <html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#21132e" name="theme-color" />
+    <meta
+      content="Portfolio de Chiara Guégan, étudiante en BUT MMI à Lannion. Web design, communication, graphisme et audiovisuel."
+      name="description"
+    />
+    <title>Chiara Guégan - Tableau d’inspiration MMI</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="portfolio.css" rel="stylesheet" />
+    <script defer src="script.js"></script>
+    <script defer src="project-previews.js"></script>
+    <script defer src="post-it-panels.js"></script>
+  </head>
 
-<head>
-  <meta charset="utf-8" />
-  <meta content="width=device-width, initial-scale=1" name="viewport" />
-  <meta content="#271638" name="theme-color" />
-  <meta
-    content="Portfolio de Chiara Guégan, étudiante en BUT MMI à Lannion. Web design, communication, graphisme et audiovisuel."
-    name="description" />
-  <title>Chiara Guégan — Portfolio créatif</title>
-  <link href="https://fonts.googleapis.com" rel="preconnect" />
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    rel="stylesheet" />
-  <link href="styles.css" rel="stylesheet" />
-  <script defer="" src="script.js"></script>
-  <style>
-    /* Les étoiles sont vectorielles : aucun remplacement par des emojis sur mobile. */
-    .star-icon {
-      display: inline-block;
-      width: 1em;
-      height: 1em;
-      vertical-align: -.1em;
-      fill: currentColor;
-      flex-shrink: 0;
-    }
-
-    .marquee .star-icon {
-      width: 1em;
-      height: 1em;
-    }
-
-    .contact-stamp .star-icon {
-      width: 1em;
-      height: 1em;
-    }
-
-    /* Préservation des visuels complets et des deux faces du dépliant. */
-    .project-visual.project-visual-contained {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      background: #efe9f5;
-    }
-
-    .project-visual.project-visual-contained img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .project-visual.project-visual-dark {
-      background: #0f0c14;
-    }
-
-    .dialog-image.dialog-contained {
-      display: block;
-      width: 100%;
-      object-fit: contain;
-      background: #efe9f5;
-      padding: 18px;
-      border-radius: 12px;
-    }
-
-    .dialog-image.dialog-dark {
-      background: #0f0c14;
-    }
-
-    .dialog-gallery.dialog-gallery-two {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      margin: 0 0 24px;
-    }
-
-    .dialog-gallery.dialog-gallery-two img {
-      width: 100%;
-      display: block;
-      background: #efe9f5;
-      border-radius: 12px;
-      padding: 14px;
-      object-fit: contain;
-    }
-
-    @media (min-width:900px) {
-      .dialog-gallery.dialog-gallery-two {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    /* Carte Trégor Cinéma : aperçu autonome, sans image supplémentaire. */
-    .visual-tregor {
-      background: #20152e;
-    }
-
-    .visual-tregor .tregor-preview {
-      width: 100%;
-      min-height: 250px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      padding: 45px 28px;
-      text-align: center;
-      color: #fff;
-      background: radial-gradient(circle at 52% 35%, #6c415f 0, #29162c 55%, #16101b 100%);
-    }
-
-    .tregor-preview .tregor-year {
-      font: 700 clamp(52px, 8vw, 100px)/1 'Space Grotesk', sans-serif;
-      letter-spacing: -.06em;
-      color: #ffb8a0;
-    }
-
-    .tregor-preview .tregor-title {
-      font: 700 clamp(18px, 2.7vw, 32px)/1.1 'Space Grotesk', sans-serif;
-      letter-spacing: .03em;
-    }
-
-    .tregor-preview .tregor-subtitle {
-      font: 600 12px/1.4 'DM Sans', sans-serif;
-      letter-spacing: .19em;
-    }
-  </style>
-</head>
-
-<body>
-  <!-- Une seule définition SVG, réutilisée partout dans la page. -->
-  <svg aria-hidden="true" height="0" style="position:absolute;overflow:hidden" width="0"
-    xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <symbol id="icon-star" viewbox="0 0 24 24">
-        <path d="M12 1.7 14.1 9.9 22.3 12l-8.2 2.1L12 22.3l-2.1-8.2L1.7 12l8.2-2.1Z"></path>
-      </symbol>
-    </defs>
-  </svg>
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <nav aria-label="Navigation principale" class="nav wrap">
-      <a aria-label="Chiara Guégan, retour à l’accueil" class="wordmark" href="#accueil"><span
-          class="wordmark-symbol">c<span class="brand-dot">.</span>g</span></a>
-      <button aria-controls="nav-links" aria-expanded="false" aria-label="Ouvrir le menu" class="menu-toggle"
-        type="button"><span></span><span></span></button>
-      <div class="nav-links" id="nav-links"><a href="#projets">Mes projets</a><a href="#expertises">Ce que je fais</a><a
-          href="#apropos">À propos</a><a class="nav-contact" href="#contact">On se parle ? <span
-            aria-hidden="true">↗</span></a></div>
-    </nav>
-  </header>
-  <main id="contenu">
-    <section aria-labelledby="hero-title" class="hero" id="accueil">
-      <div class="hero-grid wrap">
-        <div class="hero-copy">
-          <p class="eyebrow"><span aria-hidden="true" class="sparkle"><svg aria-hidden="true" class="star-icon"
-                viewbox="0 0 24 24">
-                <use href="#icon-star"></use>
-              </svg></span> WEB DESIGN · COMMUNICATION · CRÉATION</p>
-          <h1 id="hero-title">Salut, moi<br />c’est <span class="script-name">Chiara<span aria-hidden="true"
-                class="hand-underline"></span></span><span class="period">.</span></h1>
-          <p class="hero-lead">J’assemble les idées, les images et le code pour créer des projets qui ont quelque chose
-            à raconter.</p>
-          <div class="hero-actions"><a class="button button-dark" href="#projets">Découvrir mes projets <span
-                aria-hidden="true">↘</span></a><a class="text-link" download=""
-              href="assets/CV_Chiara_Guégan.pdf">Télécharger mon CV <span aria-hidden="true">↗</span></a></div>
-          <div class="hero-footnote">En recherche de stage d’avril à juin 2026 <span class="hero-separator">/</span>
-            Lannion et Vannes, Bretagne</div>
+  <body>
+    <svg aria-hidden="true" width="0" height="0" class="svg-definitions">
+      <filter id="city-detail" color-interpolation-filters="sRGB">
+        <feConvolveMatrix order="3" kernelMatrix="0 -0.035 0 -0.035 1.14 -0.035 0 -0.035 0" preserveAlpha="true"/>
+      </filter>
+    </svg>
+    <svg
+      aria-hidden="true"
+      height="0"
+      class="svg-definitions"
+      width="0"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <symbol id="icon-star" viewbox="0 0 24 24">
+          <path d="M12 1.7 14.1 9.9 22.3 12l-8.2 2.1L12 22.3l-2.1-8.2L1.7 12l8.2-2.1Z"></path>
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <main
+      class="fridge-wall loose-wall sticky-wall inspiration-wall clear-wall metal-page atelier-page"
+      id="contenu"
+    >
+      <header class="gallery-menu">
+        <nav aria-label="Navigation principale">
+          <button type="button" data-collection="tout">Projets</button>
+          <button type="button" data-panel="apropos">À propos</button>
+          <button type="button" data-panel="expertises">Compétences</button>
+          <a href="assets/CV_Chiara_Guégan.pdf" download>CV ↓</a>
+          <button type="button" data-panel="contact">Contact</button>
+        </nav>
+      </header>
+      <div class="fridge-collage">
+        <section class="wall-identity" aria-labelledby="wall-title">
+          <h1 id="wall-title">Chiara <span>Guégan</span></h1>
+          <strong>Je recherche un stage</strong>
+          <p>Web design, communication et UI/UX</p>
+          <small
+            >Du 5 avril au 18 juin 2027 <span class="hero-separator">/</span> Lannion et Vannes,
+            Bretagne</small
+          >
+        <button class="contact-cover" type="button" data-panel="contact" aria-label="Je recherche un stage · Me contacter"></button></section>
+        <div class="color-notes">
+          <button
+            class="little-note sticky-all reference-note reference-tab"
+            type="button"
+            data-collection="tout"
+            aria-label="Projets / Portfolio, 27 fiches"
+          >
+            <span class="reference-note-face" aria-hidden="true"
+              >Projets<br />Portfolio <b aria-hidden="true">↗</b></span
+            >
+          </button>
+          <button
+            class="little-note sticky-travel reference-note"
+            type="button"
+            data-panel="carnet-voyages"
+            aria-label="Mes voyages"
+          >
+            <span class="reference-note-face" aria-hidden="true"
+              ><b class="note-plane" aria-hidden="true">✈</b>Mes voyages</span
+            >
+          </button>
+          <button class="little-note sticky-skills" type="button" data-panel="expertises">
+            <span>Compétences</span><small>Ce que je sais faire ↗</small>
+          </button>
+          <button class="little-note sticky-me" type="button" data-panel="apropos">
+            <span>Moi !</span><small>Derrière les projets ↗</small>
+          </button>
+          <button
+            class="little-note sticky-contact reference-note"
+            type="button"
+            data-panel="engagements" aria-label="Mes engagements en arbitrage et bénévolat">
+            <span class="reference-note-face" aria-hidden="true"><svg viewBox="0 0 64 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <g transform="rotate(-24 14 14)">
+                  <circle cx="14" cy="14" r="12"/><path d="M2 14h24M14 2v24M6 5q10 9 0 18M22 5q-10 9 0 18"/>
+                </g>
+                <path d="M48 14C44 11 40 8 41 5a4 4 0 0 1 7-1 4 4 0 0 1 7 1c1 3-3 6-7 9Z" fill="currentColor"/>
+                <path d="M34 16h4v9h-4zM38 18l5-2 8 1q3 2 0 4h-6M52 20l8-5q4 0 2 3l-10 7-14-2"/>
+              </svg>Mes<br>engagements</span>
+          </button>
+          <button
+            class="little-note sticky-montage reference-note"
+            type="button"
+            data-collection="audiovisuel"
+            aria-label="Montage vidéo"
+          >
+            <span class="reference-note-face" aria-hidden="true"
+              ><b aria-hidden="true">□</b><span>Montage<br />vidéo</span></span
+            >
+          </button>
+          <button
+            class="little-note sticky-figma reference-note"
+            type="button"
+            data-collection="web"
+            aria-label="Figma / maquette mobile"
+          >
+            <span class="reference-note-face" aria-hidden="true"
+              ><b aria-hidden="true">□</b><span>Figma /<br />maquette mobile</span></span
+            >
+          </button>
+          <button
+            class="little-note sticky-focus reference-note"
+            type="button"
+            data-panel="contact"
+            aria-label="Objectifs de stage · Me contacter"
+          >
+            <span class="reference-note-face" aria-hidden="true"
+              >Objectifs <b aria-hidden="true">✧</b
+              ><i>✓ Finaliser mes projets<br />□ Stage MMI<br />□ Enrichir mon portfolio</i></span
+            >
+          </button>
+          <a class="little-note sticky-cv" href="assets/CV_Chiara_Guégan.pdf" download
+            ><span>Mon CV</span><small>Télécharger ↓</small></a
+          >
         </div>
-        <div class="hero-art">
-          <div class="hero-photo-frame"><img alt="Chiara devant les pyramides au coucher du soleil"
-              src="assets/moi-2.png" /></div>
+        <button class="fridge-print pinned print-arche" type="button" data-panel="arche">
+          <img src="assets/realisations/arche.jpg" alt="" />
+          <span>L’Arche</span><small>La Belle Porte ↗</small>
+        </button>
+        <button class="fridge-print pinned print-kult" type="button" data-panel="kult" aria-label="KULT Studios">
+          <img src="assets/realisations/kult-chrome.png" alt="KULT Studios" />
+        </button>
+        <button class="fridge-print pinned print-cavan" type="button" data-panel="cavan">
+          <img src="assets/cavan-parcours.jpg" alt="" />
+          <span>Destination Cavan</span><small>Une balade à inventer ↗</small>
+        </button>
+        <button class="fridge-print pinned print-film print-boco" type="button" data-panel="boco-lokko">
+          <img src="assets/boco-plan-noel.jpg" alt="" /><span>Noël chez Boco Lokko</span
+          ><small>Vidéo de Noël ↗</small>
+        </button>
+        <button class="fridge-print pinned print-bonbons" type="button" data-panel="bonbons">
+          <img src="assets/les-bonbons-site.png" alt="" />
+          <span>Les Bon-bons</span><small>Une vitrine gourmande ↗</small>
+        </button>
+        <button class="fridge-print pinned print-novacook" type="button" data-panel="novacook">
+          <img src="assets/novacook-miniature-linkedin.png" alt="" />
+          <span>Novacook</span><small>On tourne ! ↗</small>
+        </button>
+
+        <div class="photo-strip pinned" aria-label="Bande photomaton">
+          <button class="photo-slot has-photo" type="button" data-panel="contact" aria-label="Me contacter">
+            <img
+              src="assets/photos/photo-9249.jpg"
+              alt="Chiara sur un belvédère au-dessus de la mer"
+              decoding="async"
+            />
+          </button>
+          <button class="photo-slot has-photo" type="button" data-panel="contact" aria-label="Me contacter">
+            <img
+              src="assets/photos/photo-5590.jpg"
+              alt="Chiara devant les pyramides au coucher du soleil"
+              decoding="async"
+            />
+          </button>
+          <button class="photo-slot has-photo" type="button" data-panel="contact" aria-label="Me contacter">
+            <img
+              src="assets/photos/photo-9560.jpg"
+              alt="Chiara à côté d’un sapin décoré"
+              decoding="async"
+            />
+          </button>
+          <button class="photo-slot has-photo" type="button" data-panel="contact" aria-label="Me contacter">
+            <img
+              src="assets/photos/photo-4640.jpg"
+              alt="Chiara sur une terrasse au coucher du soleil"
+              decoding="async"
+            />
+          </button>
         </div>
+        <button class="photo-slot loose-polaroid polaroid-one has-photo" type="button" data-panel="contact" aria-label="Me contacter">
+          <img
+            src="assets/photos/portrait-terrasse.jpg"
+            alt="Chiara dans un fauteuil suspendu"
+            decoding="async"
+          />
+        </button>
+        <button class="photo-slot loose-polaroid polaroid-two has-photo" type="button" data-panel="contact" aria-label="Me contacter">
+          <img
+            src="assets/photos/portrait-cote.jpg"
+            alt="Chiara sur les rochers au bord de l’eau"
+            decoding="async"
+          />
+        </button>
+        <button class="fridge-print pinned print-pollution" type="button" data-panel="pollution">
+          <img src="assets/pollution-marine.png" alt="" />
+          <span>Pollution marine</span><small>Présentation interactive ↗</small>
+        </button>
+        <button class="fridge-print pinned print-tregor-cinema" type="button" data-panel="tregor-cinema">
+          <img src="assets/tregor-cinema-miniature.jpg" alt="" /><span>Trégor Cinéma</span
+          ><small>Stop motion ↗</small>
+        </button>
+        <button class="photo-slot flight-photo has-photo" type="button" data-panel="contact" aria-label="Me contacter">
+          <img
+            src="assets/photos/photo-6566.jpg"
+            alt="Chiara devant la tour de Belém"
+            decoding="async"
+          />
+        </button>
+        <div class="spare-magnets" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>
-      <div aria-label="Imaginer, concevoir, créer, partager" class="marquee">
-        <div class="marquee-track"><span>IMAGINER</span><b aria-hidden="true"><svg aria-hidden="true" class="star-icon"
-              viewbox="0 0 24 24">
-              <use href="#icon-star"></use>
-            </svg></b><span>CONCEVOIR</span><b aria-hidden="true"><svg aria-hidden="true" class="star-icon"
-              viewbox="0 0 24 24">
-              <use href="#icon-star"></use>
-            </svg></b><span>CRÉER</span><b aria-hidden="true"><svg aria-hidden="true" class="star-icon"
-              viewbox="0 0 24 24">
-              <use href="#icon-star"></use>
-            </svg></b><span>PARTAGER</span></div>
-      </div>
-    </section>
-    <section aria-labelledby="projects-title" class="section projects-section wrap" id="projets">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">01 / PORTFOLIO</p>
-          <h2 id="projects-title">Quelques projets<br /><em>à découvrir.</em></h2>
-        </div>
-        <p class="section-intro">Du premier croquis au résultat final : une sélection de travaux réalisés pendant mes
-          études en MMI.</p>
-      </div>
-      <div aria-label="Filtrer les projets" class="filters" role="group"><button aria-pressed="true"
-          class="filter active" data-filter="tout" type="button">Tout voir <span>19</span></button><button
-          aria-pressed="false" class="filter" data-filter="web" type="button">Web design</button><button
-          aria-pressed="false" class="filter" data-filter="graphisme" type="button">Graphisme</button><button
-          aria-pressed="false" class="filter" data-filter="audiovisuel" type="button">Audiovisuel</button><button
-          aria-pressed="false" class="filter" data-filter="communication" type="button">Communication</button></div>
-      <div class="project-grid">
-        <article class="project-card card-large" data-category="web" data-project="pokezone">
-          <button aria-label="Voir le projet PokéZone" class="project-open" type="button">
-            <div class="project-visual visual-poke"><img alt="Captures des pages du site PokéZone" loading="lazy"
-                src="assets/pokezone.jpg" /><span class="project-number">01 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">DÉVELOPPEMENT WEB · UI</p>
-                <h3>PokéZone</h3>
-                <p>Une interface pour explorer et collectionner l’univers Pokémon.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="graphisme communication" data-project="westfest">
-          <button aria-label="Voir le projet À l’West Fest" class="project-open" type="button">
-            <div class="project-visual visual-fest"><img alt="Affiche du festival étudiant À l’West Fest" loading="lazy"
-                src="assets/affiche-west-fest.jpg" /><span class="project-number">02 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">DIRECTION ARTISTIQUE · AFFICHE</p>
-                <h3>À l’West Fest</h3>
-                <p>Une affiche qui donne le ton à un festival étudiant.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="audiovisuel" data-project="film">
-          <button aria-label="Voir le projet Au-delà des apparences" class="project-open" type="button">
-            <div class="project-visual visual-film"><img alt="Image du court métrage" loading="lazy"
-                src="assets/film-discriminations.jpg" /><span aria-hidden="true" class="film-play">▶</span><span
-                class="project-number">03 / 19</span><span aria-hidden="true" class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">COURT MÉTRAGE · SENSIBILISATION</p>
-                <h3>Au-delà des apparences</h3>
-                <p>Une fiction collective sur les discriminations à l’embauche.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card card-large" data-category="communication graphisme" data-project="cavan">
-          <button aria-label="Voir le projet Destination Cavan" class="project-open" type="button">
-            <div class="project-visual visual-cavan"><img alt="Couverture du cahier des charges pour Cavan"
-                loading="lazy" src="assets/cavan-cahier-des-charges.jpg" /><span class="project-number">04 /
-                19</span><span aria-hidden="true" class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">STRATÉGIE · VALORISATION</p>
-                <h3>Destination Cavan</h3>
-                <p>Imaginer un parcours pour faire découvrir une commune bretonne.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="communication web" data-project="audit">
-          <button aria-label="Voir le projet Le Grand Léjon" class="project-open" type="button">
-            <div class="project-visual visual-audit"><img alt="Logo du Grand Léjon" loading="lazy"
-                src="assets/grand-lejon.jpg" /><span class="project-number">05 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">AUDIT · COMMUNICATION DIGITALE</p>
-                <h3>Le Grand Léjon</h3>
-                <p>Analyser une présence en ligne et proposer des pistes concrètes.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="audiovisuel communication" data-project="podcast">
-          <button aria-label="Voir le projet Culture Numérique" class="project-open" type="button">
-            <div class="project-visual visual-podcast"><img alt="Vignette du podcast Art &amp; Fact" loading="lazy"
-                src="assets/podcast.png" /><span class="project-number">06 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">PODCAST · NARRATION</p>
-                <h3>Culture Numérique</h3>
-                <p>Explorer l’impact des nouvelles technologies dans l’art.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="web" data-project="voyage">
-          <button aria-label="Voir le projet Voyage &amp; destinations" class="project-open" type="button">
-            <div class="project-visual visual-voyage"><img alt="Capture du site de voyage" loading="lazy"
-                src="assets/site-voyage.jpg" /><span class="project-number">07 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">DÉVELOPPEMENT WEB · INTERFACE</p>
-                <h3>Voyage &amp; destinations</h3>
-                <p>Présenter et explorer des destinations sur un site web clair.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="communication" data-project="festivalcom">
-          <button aria-label="Voir le projet La communication d’À l’West Fest" class="project-open" type="button">
-            <div class="project-visual visual-festivalcom"><img alt="Visuel du festival À l’West Fest" loading="lazy"
-                src="assets/audit-west-fest.jpg" /><span class="project-number">08 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">COMMUNICATION · FESTIVAL</p>
-                <h3>La communication d’À l’West Fest</h3>
-                <p>Faire vivre le festival sur plusieurs semaines, jusqu’au jour J.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="web" data-project="bonbons">
-          <button aria-label="Voir le projet Les Bon-bons" class="project-open" type="button">
-            <div class="project-visual visual-bonbons"><img alt="Page d’accueil du site Les Bon-bons" loading="lazy"
-                src="assets/les-bonbons-site.png" /><span class="project-number">09 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">WEB · UI/UX · CONFISERIE</p>
-                <h3>Les Bon-bons</h3>
-                <p>Un prototype de boutique de confiserie, du catalogue à l’espace gérant.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="audiovisuel communication" data-project="novacook">
-          <button aria-label="Voir le projet Novacook" class="project-open" type="button">
-            <div class="project-visual visual-novacook"><img alt="Chiara dans la publicité Novacook" loading="lazy"
-                src="assets/novacook-affiche.jpg" /><span aria-hidden="true" class="film-play">▶</span><span
-                class="project-number">10 / 19</span><span aria-hidden="true" class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">SAE 202 · PUBLICITÉ VIDÉO</p>
-                <h3>Novacook</h3>
-                <p>Une simulation d’entreprise conclue par une publicité de 45 secondes.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="web" data-project="escape-game">
-          <button aria-label="Voir le projet Escape game informatique" class="project-open" type="button">
-            <div class="project-visual visual-escape">
-              <div aria-label="Visuel de l’escape game informatique" class="escape-preview"><span
-                  class="escape-preview-top">PROJET DE PREMIÈRE <span>HTML /
-                    01</span></span><strong>ESCAPE<br /><em>GAME</em><span class="escape-cursor">_</span></strong><span
-                  class="escape-preview-bottom">INFORMATIQUE <span>→ ENTRER DANS LE JEU</span></span></div><span
-                class="project-number">11 / 19</span><span aria-hidden="true" class="project-arrow">↗</span>
-            </div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">PREMIÈRE · PREMIERS PAS EN HTML</p>
-                <h3>Escape game informatique</h3>
-                <p>Mon premier projet web : un escape game autour de l’informatique.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="graphisme" data-project="dithyrambos"><button
-            aria-label="Voir le projet Dithyrambos" class="project-open" type="button">
-            <div class="project-visual visual-dithyrambos project-visual-contained"><img
-                alt="Logo Dithyrambos en format vertical" loading="lazy"
-                src="assets/logo-dithyrambos-vertical.png" /><span class="project-number">12 / 19</span><span
-                aria-hidden="true" class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">GRAPHISME · IDENTITÉ VISUELLE</p>
-                <h3>Dithyrambos</h3>
-                <p>Un logo expressif pour une marque de vins naturels.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button></article>
-        <article class="project-card" data-category="web communication" data-project="pollution"><button
-            aria-label="Voir le projet Pollution plastique" class="project-open" type="button">
-            <div class="project-visual visual-pollution project-visual-contained"><img
-                alt="Illustration du poisson et de la pollution marine" loading="lazy"
-                src="assets/pollution-marine.png" /><span class="project-number">13 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">DÉVELOPPEMENT WEB · PRÉSENTATION</p>
-                <h3>Pollution plastique</h3>
-                <p>Une présentation interactive sur la pollution des océans.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button></article>
-        <article class="project-card" data-category="graphisme communication" data-project="depliant"><button
-            aria-label="Voir le projet Dépliant BUT MMI" class="project-open" type="button">
-            <div class="project-visual visual-depliant project-visual-contained"><img
-                alt="Recto du dépliant trois volets BUT MMI" loading="lazy" src="assets/depliant-mmi-recto.png" /><span
-                class="project-number">14 / 19</span><span aria-hidden="true" class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">GRAPHISME · COMMUNICATION PRINT</p>
-                <h3>Dépliant BUT MMI</h3>
-                <p>Un dépliant trois volets pour présenter la formation MMI.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button></article>
-        <article class="project-card" data-category="web" data-project="arbres"><button
-            aria-label="Voir le projet Arbres remarquables" class="project-open" type="button">
-            <div class="project-visual visual-arbres project-visual-contained"><img
-                alt="Capture de la carte des arbres remarquables" loading="lazy"
-                src="assets/arbres-remarquables.png" /><span class="project-number">15 / 19</span><span
-                aria-hidden="true" class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">DÉVELOPPEMENT WEB · CARTE INTERACTIVE</p>
-                <h3>Arbres remarquables</h3>
-                <p>Une carte interactive des arbres remarquables des Côtes-d’Armor.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button></article>
-        <article class="project-card" data-category="web communication" data-project="curiopop"><button
-            aria-label="Voir le projet Curio Pop" class="project-open" type="button">
-            <div class="project-visual visual-curiopop project-visual-contained"><img alt="Logo coloré Curio Pop"
-                loading="lazy" src="assets/curio-pop.png" /><span class="project-number">16 / 19</span><span
-                aria-hidden="true" class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">WEB DESIGN · WORDPRESS</p>
-                <h3>Curio Pop</h3>
-                <p>Un site WordPress consacré à la culture populaire.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button></article>
-        <article class="project-card" data-category="graphisme communication" data-project="science"><button
-            aria-label="Voir le projet La lumière et nos aliments" class="project-open" type="button">
-            <div class="project-visual visual-science project-visual-contained project-visual-dark"><img
-                alt="Affiche scientifique La lumière au service de nos aliments" loading="lazy"
-                src="assets/affiche-science.png" /><span class="project-number">17 / 19</span><span aria-hidden="true"
-                class="project-arrow">↗</span></div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">GRAPHISME · INFOGRAPHIE</p>
-                <h3>La lumière et nos aliments</h3>
-                <p>Une affiche scientifique sur la spectroscopie d’absorption.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button></article>
-        <article class="project-card" data-category="audiovisuel communication" data-project="tregor-cinema">
-          <button aria-label="Voir le projet Vœux Trégor Cinéma 2027" class="project-open" type="button">
-            <div class="project-visual visual-tregor">
-              <div aria-hidden="true" class="tregor-preview"><span class="tregor-subtitle">TRÉGOR CINÉMA</span><strong
-                  class="tregor-year">2027</strong><span class="tregor-title">BONNE ANNÉE !</span><span
-                  class="tregor-subtitle">STOP MOTION · VŒUX</span></div><span class="project-number">18 /
-                19</span><span aria-hidden="true" class="project-arrow">↗</span>
-            </div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">AUDIOVISUEL · STOP MOTION</p>
-                <h3>Trégor Cinéma — Vœux 2027</h3>
-                <p>Une vidéo de vœux créative pour souhaiter la bonne année à travers le stop motion.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-        <article class="project-card" data-category="audiovisuel communication" data-project="boco-lokko">
-          <button aria-label="Voir le projet Boco Lokko" class="project-open" type="button">
-            <div class="project-visual visual-film">
-              <img alt="Desserts en cours de préparation dans les bocaux de Boco Lokko" loading="lazy"
-                src="assets/boco_lokko.jpg" />
-              <span aria-hidden="true" class="film-play">▶</span>
-              <span class="project-number">19 / 19</span><span aria-hidden="true" class="project-arrow">↗</span>
-            </div>
-            <div class="project-info">
-              <div>
-                <p class="project-type">FILM D’ENTREPRISE · INTERVIEW</p>
-                <h3>Boco Lokko</h3>
-                <p>Dans les cuisines de Marine et Fred Lucas, de la mise en bocaux au service traiteur.</p>
-              </div><span class="project-link">Voir le projet ↗</span>
-            </div>
-          </button>
-        </article>
-      </div>
-    </section>
-    <section aria-labelledby="expertise-title" class="section expertise-section" id="expertises">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">02 / SAVOIR-FAIRE</p>
-            <h2 id="expertise-title">Plusieurs cordes<br /><em>à mon arc.</em></h2>
-          </div>
-          <p class="section-intro">Une formation transversale qui me permet de passer de l’idée à la réalisation.</p>
-        </div>
-        <div class="expertise-grid">
-          <div class="expertise-card"><span aria-hidden="true" class="expertise-icon">⌘</span><span
-              class="expertise-n">01</span>
-            <h3>Web &amp; UI/UX</h3>
-            <p>Structurer l’information, dessiner des wireframes, créer des maquettes et intégrer des interfaces
-              accessibles et responsives.</p><span class="skill-list">HTML / CSS · JavaScript · Figma · WordPress</span>
-          </div>
-          <div class="expertise-card"><span aria-hidden="true" class="expertise-icon"><svg aria-hidden="true"
-                class="star-icon" viewbox="0 0 24 24">
-                <use href="#icon-star"></use>
-              </svg></span><span class="expertise-n">02</span>
-            <h3>Graphisme</h3>
-            <p>Construire une identité visuelle, travailler la typographie et composer des affiches ou des contenus pour
-              les réseaux sociaux.</p><span class="skill-list">Illustrator · Photoshop · Canva</span>
-          </div>
-          <div class="expertise-card"><span aria-hidden="true" class="expertise-icon">◉</span><span
-              class="expertise-n">03</span>
-            <h3>Audiovisuel</h3>
-            <p>Écrire un scénario et un storyboard, cadrer et enregistrer, puis monter un récit rythmé en image et en
-              son.</p><span class="skill-list">DaVinci Resolve · CapCut · storyboard</span>
-          </div>
-          <div class="expertise-card"><span aria-hidden="true" class="expertise-icon">✎</span><span
-              class="expertise-n">04</span>
-            <h3>Communication</h3>
-            <p>Analyser une cible, auditer des supports, formuler des recommandations et bâtir une stratégie de
-              diffusion cohérente.</p><span class="skill-list">Stratégie · audit · contenus</span>
-          </div>
-          <div class="expertise-card"><span aria-hidden="true" class="expertise-icon">◷</span><span
-              class="expertise-n">05</span>
-            <h3>Gestion de projet</h3>
-            <p>Définir des objectifs, répartir les rôles, planifier les étapes et adapter le travail collectif aux
-              contraintes et aux retours.</p><span class="skill-list">Cahier des charges · organisation · équipe</span>
-          </div>
-          <div class="expertise-card"><span aria-hidden="true" class="expertise-icon"><svg aria-hidden="true"
-                class="star-icon" viewbox="0 0 24 24">
-                <use href="#icon-star"></use>
-              </svg></span><span class="expertise-n">06</span>
-            <h3>Identité visuelle</h3>
-            <p>Associer couleurs, formes et messages pour rendre un projet reconnaissable sur ses différents supports.
-            </p><span class="skill-list">Recherche · direction artistique · déclinaisons</span>
-          </div>
+    </main>
+    <template id="detail-engagements">
+      <div class="travel-journal">
+        <header><p class="journal-label">Carnet personnel</p><h2 id="dialog-title">Mes engagements</h2></header>
+        <div class="travel-spreads">
+          <article class="travel-spread">
+            <div class="travel-spread-heading"><h3>Arbitre officielle</h3><p>Basket-ball · De 2024 à aujourd’hui</p></div>
+            <img class="engagement" src="assets/realisations/arbitre.png" alt="Chiara en tenue d’arbitre de basket-ball">
+            <p>Sur le terrain, je dois suivre le jeu, prendre une décision en quelques secondes et savoir l’expliquer aux équipes.</p>
+          </article>
+          <article class="travel-spread">
+            <div class="travel-spread-heading"><h3>Bénévolat</h3><p>Bénévole dans une association</p></div>
+            <img class="engagement" src="assets/realisations/fleurs.jpg" alt="Chiara au marché de Noël, derrière les fleurs qu’elle a créées">
+            <p>Pour le premier marché de Noël de l’association, j’ai créé les fleurs que je présente ici sur mon stand.</p>
+          </article>
         </div>
       </div>
-    </section>
-    <section aria-labelledby="about-title" class="section about-section wrap" id="apropos">
-      <div class="about-visual">
-        <div class="about-frame"><img alt="Chiara souriante en terrasse" class="about-photo"
-            src="assets/chiara-apropos.jpg" /></div>
-      </div>
-      <div class="about-copy">
-        <p class="eyebrow">03 / QUI JE SUIS</p>
-        <h2 id="about-title">Un peu plus<br /><em>sur moi.</em></h2>
-        <p class="about-lead">Je suis Chiara, étudiante en 2e année de BUT Métiers du Multimédia et de l’Internet à
-          l’IUT de Lannion.</p>
-        <p>J’aime comprendre comment les choses fonctionnent, imaginer des solutions et les rendre visibles. La
-          mosaïque, transmise par ma mère, m’a appris la patience et le soin du détail : assembler pièce après pièce
-          jusqu’à former un tout.</p>
-        <p>Sur un terrain de basket, mon rôle d’arbitre m’apprend à décider, communiquer et garder mon calme. Dans un
-          projet créatif, je retrouve ce même plaisir de construire avec les autres.</p>
-        <div class="about-highlights">
-          <div><span aria-hidden="true" class="path-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7"
-                viewbox="0 0 24 24">
-                <path d="M3 21h18M5 21V6l7-3 7 3v15M9 9h1m4 0h1M9 13h1m4 0h1M10 21v-4h4v4" stroke-linecap="round"
-                  stroke-linejoin="round"></path>
-              </svg></span>
-            <div><strong>2025 → aujourd’hui</strong><span>BUT MMI · IUT de Lannion</span></div>
-          </div>
-          <div><span aria-hidden="true" class="path-icon"><svg fill="none" stroke="currentColor" stroke-width="1.7"
-                viewbox="0 0 24 24">
-                <path d="M4 19h16M6 19V8l6-4 6 4v11M9 11h6M9 15h6" stroke-linecap="round" stroke-linejoin="round">
-                </path>
-              </svg></span>
-            <div><strong>2025</strong><span>Baccalauréat général · NSI / Physique-Chimie</span></div>
-          </div>
-          <div><span aria-hidden="true" class="path-icon"><svg fill="none" stroke="currentColor" stroke-width="1.6"
-                viewbox="0 0 24 24">
-                <circle cx="12" cy="12" r="9"></circle>
-                <path d="M12 3c-2 3-2 6 0 9s2 6 0 9M3 12h18M5 6c3 2 5 4 7 6s4 4 7 6" stroke-linecap="round"></path>
-              </svg></span>
-            <div><strong>Depuis 2024</strong><span>Arbitre départementale de basket</span></div>
-          </div>
+    </template>
+    <template id="detail-carnet-voyages">
+      <div class="travel-journal">
+        <header>
+          <p class="journal-label">Carnet personnel</p>
+          <h2 id="dialog-title">Mes voyages</h2>
+        </header>
+        <div class="travel-spreads">
+          <article class="travel-spread spread-croatie">
+            <div class="travel-spread-heading"><h3>Croatie</h3></div>
+            <div class="journey-pictures pictures-2">
+              <img
+                src="assets/voyages/img_4804.jpg"
+                alt="Toits de tuiles face à la baie"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/voyages/img_4654.jpg"
+                alt="Vue sur la ville au coucher du soleil en Croatie"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </article>
+          <article class="travel-spread spread-angleterre">
+            <div class="travel-spread-heading">
+              <h3>Angleterre</h3>
+              <p>J’ai fait un séjour linguistique en Angleterre.</p>
+            </div>
+            <div class="journey-pictures pictures-2">
+              <img
+                src="assets/voyages/img_3483.jpg"
+                alt="Big Ben et le palais de Westminster"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/voyages/img_3390.jpg"
+                alt="La grande roue du London Eye"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </article>
+          <article class="travel-spread spread-portugal">
+            <div class="travel-spread-heading"><h3>Portugal</h3></div>
+            <div class="journey-pictures pictures-2">
+              <img src="assets/realisations/portugal.jpg" alt="Le pont du 25 Avril sur le Tage à Lisbonne" loading="lazy" />
+              <img
+                src="assets/voyages/img_6642.jpg"
+                alt="Remparts sous un ciel bleu à Lisbonne"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </article>
+          <article class="travel-spread spread-egypte">
+            <div class="travel-spread-heading"><h3>Égypte</h3></div>
+            <div class="journey-pictures pictures-2">
+              <img
+                src="assets/voyages/img_6396.jpg"
+                alt="Montgolfières au lever du jour à Louxor"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/voyages/img_6508.jpg"
+                alt="Colonnes de pierre à Louxor"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </article>
+          <article class="travel-spread spread-reunion">
+            <div class="travel-spread-heading"><h3>La Réunion</h3></div>
+            <div class="journey-pictures pictures-3">
+              <img
+                src="assets/voyages/lac.jpg"
+                alt="Reflets de la forêt et des montagnes sur un lac"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/voyages/img_5998.jpg"
+                alt="Cascades au-dessus d’un bassin turquoise"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/voyages/img_6018.jpg"
+                alt="Vallée entre deux montagnes verdoyantes"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </article>
+          <article class="travel-spread spread-new-york">
+            <div class="travel-spread-heading"><h3>New York</h3></div>
+            <div class="journey-pictures city-pictures">
+              <img src="assets/voyages/new-york-1.webp" alt="Manhattan et le pont de Brooklyn vus depuis les rives de l’East River" loading="lazy" decoding="async" />
+              <img src="assets/voyages/new-york-2.webp" alt="L’Empire State Building au-dessus des toits de Manhattan" loading="lazy" decoding="async" />
+              <img src="assets/voyages/new-york-3.webp" alt="Le pont de Brooklyn au coucher du soleil" loading="lazy" decoding="async" />
+            </div>
+          </article>
+          <article class="travel-spread spread-rome">
+            <div class="travel-spread-heading"><h3>Rome</h3></div>
+            <div class="journey-pictures city-pictures">
+              <img src="assets/voyages/rome-1.webp" alt="Voûte peinte et dorée de la galerie des Cartes géographiques au Vatican" loading="lazy" decoding="async" />
+              <img src="assets/voyages/rome-2.webp" alt="Fontaine des Quatre-Fleuves sur la piazza Navona" loading="lazy" decoding="async" />
+              <img src="assets/voyages/rome-3.webp" alt="Les arcades du Colisée illuminées de nuit" loading="lazy" decoding="async" />
+            </div>
+          </article>
         </div>
-        <a class="text-link" download="" href="assets/CV_Chiara_Guégan.pdf">Mon parcours en détail <span
-            aria-hidden="true">↗</span></a>
       </div>
-    </section>
-    <section aria-labelledby="contact-title" class="contact-section" id="contact">
-      <div class="wrap contact-inner">
-        <div>
-          <p class="eyebrow">04 / CONTACT</p>
-          <h2 id="contact-title">On crée quelque chose<br /><em>ensemble ?</em></h2>
-          <p>Je recherche un stage d’avril à juin 2026 en web design ou en communication, à Lannion ou à Vannes. Parlons
-            de votre projet !</p><a class="button button-light"
-            href="mailto:chiaraguegan@free.fr?subject=Parlons%20de%20votre%20projet">M’écrire un message <span
-              aria-hidden="true">↗</span></a>
-        </div>
-        <div class="contact-card"><span aria-hidden="true" class="contact-stamp"><svg aria-hidden="true"
-              class="star-icon" viewbox="0 0 24 24">
-              <use href="#icon-star"></use>
-            </svg></span>
-          <p>UNE IDÉE ? UN PROJET ?<br />UN SIMPLE BONJOUR ?</p><a
-            href="mailto:chiaraguegan@free.fr">chiaraguegan@free.fr</a><a
-            href="https://www.linkedin.com/in/chiara-guegan-01675b3b4" rel="noopener noreferrer"
-            target="_blank">Retrouvez-moi sur LinkedIn ↗</a><span class="contact-small">Lannion · Vannes ·
-            Bretagne</span>
-        </div>
+    </template>
+    <template id="project-prints">
+      <article class="project-card card-large" data-category="web" data-project="pokezone">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet PokéZone" class="project-open" type="button">
+          <div class="project-visual visual-poke">
+            <img
+              alt="Captures des pages du site PokéZone"
+              loading="lazy"
+              src="assets/pokezone.jpg"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">DÉVELOPPEMENT WEB · UI</p>
+              <h3>PokéZone</h3>
+              <p>Une interface pour explorer et collectionner l’univers Pokémon.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="graphisme communication" data-project="westfest">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet À l’West Fest" class="project-open" type="button">
+          <div class="project-visual visual-fest">
+            <img
+              alt="Affiche du festival étudiant À l’West Fest"
+              loading="lazy"
+              src="assets/affiche-west-fest.jpg"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">DIRECTION ARTISTIQUE · AFFICHE</p>
+              <h3>À l’West Fest</h3>
+              <p>Une affiche qui donne le ton à un festival étudiant.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="audiovisuel" data-project="film">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Au-delà des apparences" class="project-open" type="button">
+          <div class="project-visual visual-film">
+            <img
+              alt="Image du court métrage"
+              loading="lazy"
+              src="assets/film-discriminations.jpg"
+            /><span aria-hidden="true" class="film-play">▶</span
+            ><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">COURT MÉTRAGE · SENSIBILISATION</p>
+              <h3>Au-delà des apparences</h3>
+              <p>Une fiction collective sur les discriminations à l’embauche.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article
+        class="project-card card-large"
+        data-category="communication graphisme"
+        data-project="cavan"
+      >
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Destination Cavan" class="project-open" type="button">
+          <div class="project-visual visual-cavan">
+            <img
+              alt="Couverture du cahier des charges pour Cavan"
+              loading="lazy"
+              src="assets/cavan-cahier-des-charges.jpg"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">STRATÉGIE · VALORISATION</p>
+              <h3>Destination Cavan</h3>
+              <p>Imaginer un parcours pour faire découvrir une commune bretonne.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="communication web" data-project="audit">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Le Grand Léjon" class="project-open" type="button">
+          <div class="project-visual visual-audit">
+            <img alt="Logo du Grand Léjon" loading="lazy" src="assets/grand-lejon.jpg" /><span
+              aria-hidden="true"
+              class="project-arrow"
+              >↗</span
+            >
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">AUDIT · COMMUNICATION DIGITALE</p>
+              <h3>Le Grand Léjon</h3>
+              <p>Analyser une présence en ligne et proposer des pistes concrètes.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="audiovisuel communication" data-project="podcast">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Culture Numérique" class="project-open" type="button">
+          <div class="project-visual visual-podcast">
+            <img alt="Vignette du podcast Art &amp; Fact" loading="lazy" src="assets/podcast.png" /><span
+              aria-hidden="true"
+              class="project-arrow"
+              >↗</span
+            >
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">PODCAST · NARRATION</p>
+              <h3>Culture Numérique</h3>
+              <p>Explorer l’impact des nouvelles technologies dans l’art.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="web" data-project="voyage">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Voyage &amp; destinations" class="project-open" type="button">
+          <div class="project-visual visual-voyage">
+            <img alt="Capture du site de voyage" loading="lazy" src="assets/site-voyage.jpg" /><span
+              aria-hidden="true"
+              class="project-arrow"
+              >↗</span
+            >
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">DÉVELOPPEMENT WEB · INTERFACE</p>
+              <h3>Voyage &amp; destinations</h3>
+              <p>Présenter et explorer des destinations sur un site web clair.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="communication" data-project="festivalcom">
+        <span class="magnet" aria-hidden="true"></span>
+        <button
+          aria-label="Voir le projet La communication d’À l’West Fest"
+          class="project-open"
+          type="button"
+        >
+          <div class="project-visual visual-festivalcom">
+            <img
+              alt="Visuel du festival À l’West Fest"
+              loading="lazy"
+              src="assets/audit-west-fest.jpg"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">COMMUNICATION · FESTIVAL</p>
+              <h3>La communication d’À l’West Fest</h3>
+              <p>Faire vivre le festival sur plusieurs semaines, jusqu’au jour J.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="web" data-project="bonbons">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Les Bon-bons" class="project-open" type="button">
+          <div class="project-visual visual-bonbons">
+            <img
+              alt="Page d’accueil du site Les Bon-bons"
+              loading="lazy"
+              src="assets/les-bonbons-site.png"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">WEB · UI/UX · CONFISERIE</p>
+              <h3>Les Bon-bons</h3>
+              <p>Un prototype de boutique de confiserie, du catalogue à l’espace gérant.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="audiovisuel communication" data-project="novacook">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Novacook" class="project-open" type="button">
+          <div class="project-visual visual-novacook">
+            <img
+              alt="Chiara dans la publicité Novacook"
+              loading="lazy"
+              src="assets/novacook-miniature-linkedin.png"
+            /><span aria-hidden="true" class="film-play">▶</span
+            ><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">PUBLICITÉ VIDÉO</p>
+              <h3>Novacook</h3>
+              <p>Une simulation d’entreprise conclue par une publicité de 45 secondes.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="web" data-project="escape-game">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Escape game informatique" class="project-open" type="button">
+          <div class="project-visual visual-escape">
+            <div aria-label="Visuel de l’escape game informatique" class="escape-preview">
+              <span class="escape-preview-top">PROJET DE PREMIÈRE <span>HTML / 01</span></span
+              ><strong>ESCAPE<br /><em>GAME</em><span class="escape-cursor">_</span></strong
+              ><span class="escape-preview-bottom">INFORMATIQUE <span>→ ENTRER DANS LE JEU</span></span>
+            </div>
+            <span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">PREMIÈRE · PREMIERS PAS EN HTML</p>
+              <h3>Escape game informatique</h3>
+              <p>Mon premier projet web : un escape game autour de l’informatique.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="graphisme" data-project="dithyrambos">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Dithyrambos" class="project-open" type="button">
+          <div class="project-visual visual-dithyrambos project-visual-contained">
+            <img
+              alt="Logo Dithyrambos en format vertical"
+              loading="lazy"
+              src="assets/logo-dithyrambos-vertical.png"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">GRAPHISME · IDENTITÉ VISUELLE</p>
+              <h3>Dithyrambos</h3>
+              <p>Un logo expressif pour une marque de vins naturels.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="web communication" data-project="pollution">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Pollution plastique" class="project-open" type="button">
+          <div class="project-visual visual-pollution project-visual-contained">
+            <img
+              alt="Illustration du poisson et de la pollution marine"
+              loading="lazy"
+              src="assets/pollution-marine.png"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">DÉVELOPPEMENT WEB · PRÉSENTATION</p>
+              <h3>Pollution plastique</h3>
+              <p>Une présentation interactive sur la pollution des océans.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="graphisme communication" data-project="depliant">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Dépliant BUT MMI" class="project-open" type="button">
+          <div class="project-visual visual-depliant project-visual-contained">
+            <img
+              alt="Recto du dépliant trois volets BUT MMI"
+              loading="lazy"
+              src="assets/depliant-mmi-recto.png"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">GRAPHISME · COMMUNICATION PRINT</p>
+              <h3>Dépliant BUT MMI</h3>
+              <p>Un dépliant trois volets pour présenter la formation MMI.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="web" data-project="arbres">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Arbres remarquables" class="project-open" type="button">
+          <div class="project-visual visual-arbres project-visual-contained">
+            <img
+              alt="Capture de la carte des arbres remarquables"
+              loading="lazy"
+              src="assets/arbres-remarquables.png"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">DÉVELOPPEMENT WEB · CARTE INTERACTIVE</p>
+              <h3>Arbres remarquables</h3>
+              <p>Une carte interactive des arbres remarquables des Côtes-d’Armor.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="web communication" data-project="curiopop">
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Curio Pop" class="project-open" type="button">
+          <div class="project-visual visual-curiopop project-visual-contained">
+            <img alt="Logo coloré Curio Pop" loading="lazy" src="assets/curio-pop.png" /><span
+              aria-hidden="true"
+              class="project-arrow"
+              >↗</span
+            >
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">WEB DESIGN · WORDPRESS</p>
+              <h3>Curio Pop</h3>
+              <p>Un site WordPress consacré à la culture populaire.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="graphisme communication" data-project="science">
+        <span class="magnet" aria-hidden="true"></span>
+        <button
+          aria-label="Voir le projet La lumière et nos aliments"
+          class="project-open"
+          type="button"
+        >
+          <div class="project-visual visual-science project-visual-contained project-visual-dark">
+            <img
+              alt="Affiche scientifique La lumière au service de nos aliments"
+              loading="lazy"
+              src="assets/affiche-science.png"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">GRAPHISME · INFOGRAPHIE</p>
+              <h3>La lumière et nos aliments</h3>
+              <p>Une affiche scientifique sur la spectroscopie d’absorption.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article
+        class="project-card"
+        data-category="audiovisuel communication"
+        data-project="tregor-cinema"
+      >
+        <span class="magnet" aria-hidden="true"></span>
+        <button aria-label="Voir le projet Vœux Trégor Cinéma 2027" class="project-open" type="button">
+          <div class="project-visual visual-tregor">
+            <img
+              src="assets/tregor-cinema-miniature.jpg"
+              alt="Bol et ingrédients en stop motion"
+              loading="lazy"
+              decoding="async"
+            /><span aria-hidden="true" class="project-arrow">↗</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">AUDIOVISUEL · STOP MOTION</p>
+              <h3>Trégor Cinéma - Vœux 2027</h3>
+              <p>Une vidéo de vœux créative pour souhaiter la bonne année à travers le stop motion.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="web graphisme" data-project="kult">
+        <button class="project-open" type="button" aria-label="Voir le projet KULT Studios">
+          <div class="project-visual">
+            <img
+              src="assets/kult-maquettes.webp"
+              alt="Maquettes mobiles de KULT Studios"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">Design d’interface</p>
+              <h3>KULT Studios</h3>
+              <p>Une interface pour découvrir les spectacles de cinq salles du Trégor.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+
+      <article class="project-card" data-category="web" data-project="peche-a-pied">
+        <button class="project-open" type="button" aria-label="Voir le projet Pêche à pied">
+          <div class="project-visual">
+            <img
+              src="assets/peche-a-pied.webp"
+              alt="Six écrans du wireframe de l’application Pêche à pied"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">Design d’expérience</p>
+              <h3>Pêche à pied</h3>
+              <p>Une application mobile imaginée pour préparer une sortie de pêche à pied.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+
+      <article class="project-card" data-category="audiovisuel communication" data-project="booktube">
+        <button
+          class="project-open"
+          type="button"
+          aria-label="Voir le projet Booktube - Le Crime de l’Orient-Express"
+        >
+          <div class="project-visual">
+            <img
+              src="assets/booktube-cover.webp"
+              alt="Visuel du livre Le Crime de l’Orient-Express"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">Vidéo et expression orale</p>
+              <h3>Booktube - Le Crime de l’Orient-Express</h3>
+              <p>Une vidéo pour donner envie de lire le roman d’Agatha Christie.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+
+      <article class="project-card" data-category="web" data-project="locfit">
+        <button class="project-open" type="button" aria-label="Voir le projet Locfit">
+          <div class="project-visual">
+            <img
+              src="assets/locfit.webp"
+              alt="Page d’accueil de Locfit pour la location de matériel sportif"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">Développement web</p>
+              <h3>Locfit</h3>
+              <p>Un site de location de matériel sportif réalisé en équipe.</p>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="audiovisuel communication" data-project="boco-lokko">
+        <button class="project-open" type="button" aria-label="Voir le projet Boco Lokko">
+          <div class="project-visual">
+            <img
+              src="assets/boco-plan-noel.jpg"
+              alt="Sapin et plats de Noël dans le plan de Boco Lokko"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-type">Audiovisuel · Communication</p>
+              <h3>Noël chez Boco Lokko</h3>
+            </div>
+          </div>
+        </button>
+      </article>
+      <article class="project-card" data-category="audiovisuel" data-project="arche">
+        <button type="button" class="project-open">
+          <div class="project-visual"><img src="assets/realisations/arche.jpg" loading="lazy" alt=""></div>
+          <div class="project-info"><div><p class="project-type">Documentaire</p><h3>L’Arche La Belle Porte</h3></div></div>
+        </button>
+      </article>
+      <article class="project-card" data-category="audiovisuel communication" data-project="traiteur">
+        <button type="button" class="project-open">
+          <div class="project-visual"><img src="assets/realisations/traiteur.jpg" loading="lazy" alt=""></div>
+          <div class="project-info"><div><p class="project-type">Audiovisuel</p><h3>En cuisine avec Boco Lokko</h3></div></div>
+        </button>
+      </article>
+      <article class="project-card" data-category="graphisme" data-project="blender">
+        <button type="button" class="project-open">
+          <div class="project-visual"><img src="assets/realisations/blender.png" loading="lazy" alt=""></div>
+          <div class="project-info"><div><p class="project-type">Graphisme 3D</p><h3>Noël en 3D</h3></div></div>
+        </button>
+      </article>
+      <article class="project-card" data-category="graphisme communication" data-project="logo-boco">
+        <button type="button" class="project-open">
+          <div class="project-visual"><img src="assets/realisations/logo-boco.png" loading="lazy" alt=""></div>
+          <div class="project-info"><div><p class="project-type">Graphisme</p><h3>Boco Lokko - Prototype de logo</h3></div></div>
+        </button>
+      </article>
+    </template>
+    <dialog aria-labelledby="dialog-title" class="project-dialog" id="project-dialog">
+      <div class="dialog-shell">
+        <button aria-label="Refermer la fiche" class="dialog-close" type="button">×</button>
+        <button class="gallery-back" type="button" hidden>← Retour aux projets</button>
+        <div id="dialog-content"></div>
       </div>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="wrap footer-inner"><a aria-label="Retour en haut" class="wordmark" href="#accueil"><span
-          class="wordmark-symbol">c<span class="brand-dot">.</span>g</span></a><span>Imaginé et développé avec soin <svg
-          aria-hidden="true" class="star-icon" viewbox="0 0 24 24">
-          <use href="#icon-star"></use>
-        </svg></span><span>© <span id="year">2026</span> Chiara Guégan</span><a href="#accueil">Retour en haut ↑</a>
-    </div>
-  </footer>
-  <dialog aria-labelledby="dialog-title" class="project-dialog" id="project-dialog">
-    <div class="dialog-shell"><button aria-label="Fermer les détails du projet" class="dialog-close"
-        type="button">×</button>
-      <div id="dialog-content"></div>
-    </div>
-  </dialog>
-  <template id="detail-pokezone">
-    <div class="dialog-heading"><span class="eyebrow">WEB DESIGN / DÉVELOPPEMENT</span>
-      <h2 id="dialog-title">PokéZone<span>.</span></h2>
-      <p>Un site web dédié à la collection et à la découverte de Pokémon.</p>
-    </div>
-    <img alt="Quatre captures d’écran du site PokéZone" class="dialog-image" src="assets/pokezone.jpg" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai développé PokéZone pour mettre en pratique les bases du développement web et de l’expérience
-          utilisateur. Le défi était de créer un site fonctionnel et accessible, avec une collection facile à parcourir.
+    </dialog>
+    <template id="detail-pokezone">
+      <div class="dialog-heading">
+        <span class="eyebrow">Web design / développement</span>
+        <h2 id="dialog-title">PokéZone<span>.</span></h2>
+        <p>Un site web dédié à la collection et à la découverte de Pokémon.</p>
+      </div>
+      <img
+        alt="Quatre captures d’écran du site PokéZone"
+        class="dialog-image"
+        src="assets/pokezone.jpg"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai développé PokéZone pour mettre en pratique les bases du développement web et de
+            l’expérience utilisateur. Le défi était de créer un site fonctionnel et accessible, avec une
+            collection facile à parcourir.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Définir le concept et les objectifs.</li>
+            <li>Réaliser un wireframe et l’arborescence.</li>
+            <li>Organiser la navigation entre les pages.</li>
+            <li>Intégrer le site en HTML et CSS.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Structurer des contenus compréhensibles, coder une interface et soigner l’ergonomie pour
+            guider les utilisateurs.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet a renforcé ma logique de codage, mon autonomie et ma capacité à résoudre des
+            problèmes concrets de conception.
+          </p>
+        </section>
+        <section>
+          <h3>Découvrir le projet</h3>
+          <p>Explorez le site directement en ligne.</p>
+          <a
+            class="text-link"
+            href="https://chiaraguegan.github.io/pokemon_chiara_guegan/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Visiter le site PokéZone ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">Outils utilisés <span>Figma · VS Code · HTML · CSS</span></p>
+    </template>
+    <template id="detail-westfest">
+      <div class="dialog-heading">
+        <span class="eyebrow">Graphisme / communication</span>
+        <h2 id="dialog-title">À l’West Fest<span>.</span></h2>
+        <p>Une affiche pour promouvoir un festival multimédia étudiant.</p>
+      </div>
+      <img
+        alt="Affiche réalisée pour À l’West Fest"
+        class="dialog-image dialog-poster"
+        src="assets/affiche-west-fest.jpg"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai conçu une affiche capable de promouvoir le festival À l’West Fest tout en respectant son
+            identité, ses valeurs et son public. Le visuel devait être immédiatement reconnaissable et
+            donner envie de découvrir l’événement.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Étudier les affiches précédentes et des événements similaires.</li>
+            <li>Créer une première maquette et une version initiale.</li>
+            <li>Recueillir les retours, ajuster la composition et finaliser l’affiche.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Analyser les codes d’une communication événementielle, hiérarchiser les informations et
+            composer un visuel adapté à sa cible.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Le passage par plusieurs versions m’a appris à faire évoluer une création à partir de retours
+            tout en gardant une identité cohérente.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">Outils utilisés <span>Canva · Photoshop · Illustrator</span></p>
+    </template>
+    <template id="detail-film">
+      <div class="dialog-heading">
+        <span class="eyebrow">Audiovisuel / fiction</span>
+        <h2 id="dialog-title">Au-delà des apparences<span>.</span></h2>
+        <p>Un court métrage de sensibilisation aux discriminations dans le monde professionnel.</p>
+      </div>
+      <video
+        class="dialog-video"
+        controls=""
+        poster="assets/film-discriminations.jpg"
+        preload="metadata"
+      >
+        <source src="assets/court-metrage.mp4" type="video/mp4" />
+        Votre navigateur ne prend pas en charge la vidéo.
+      </video>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            Avec trois autres étudiants, j’ai réalisé un film de 1 min 40 pour sensibiliser aux
+            inégalités entre les femmes et les hommes, particulièrement au moment d’un entretien
+            d’embauche.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Imaginer le concept lors d’un brainstorming.</li>
+            <li>Écrire un scénario inspiré du rythme narratif de « Bref ».</li>
+            <li>Répartir les rôles et organiser le tournage.</li>
+            <li>Monter une vidéo courte au message clair.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Écriture, mise en scène, narration audiovisuelle, organisation d’équipe et adaptation à un
+            format court.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            J’ai appris à synthétiser un message fort en peu de temps et à faire avancer un projet engagé
+            avec une équipe.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">Outils utilisés <span>DaVinci Resolve</span></p>
+    </template>
+    <template id="detail-cavan">
+      <div class="dialog-heading">
+        <span class="eyebrow">Stratégie / territoire</span>
+        <h2 id="dialog-title">Destination Cavan<span>.</span></h2>
+        <p>Valoriser une commune de moins de 2 000 habitants auprès de visiteurs européens.</p>
+      </div>
+      <div class="dialog-gallery">
+        <img
+          alt="Couverture du cahier des charges pour Cavan"
+          src="assets/cavan-cahier-des-charges.jpg"
+        /><img alt="Visuel du parcours de découverte de Cavan" src="assets/cavan-parcours.jpg" />
+      </div>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            En groupe de quatre, nous avons imaginé un projet de découverte d’une petite commune bretonne
+            pour un public de touristes étrangers. Il fallait comprendre le territoire puis présenter une
+            proposition crédible devant des élus.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Choisir la ville et analyser son contexte.</li>
+            <li>Définir le concept en équipe.</li>
+            <li>Rédiger un cahier des charges avec objectifs et contraintes.</li>
+            <li>Rencontrer les maires et défendre la proposition à l’oral.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Recherche territoriale, rédaction d’un cahier des charges, coordination d’équipe et
+            présentation d’un projet à des acteurs institutionnels.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            La rencontre avec les élus m’a aidée à adapter mon discours et à défendre une idée avec
+            davantage de clarté et d’assurance.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">Outils utilisés <span>Google Docs · Canva</span></p>
+    </template>
+    <template id="detail-audit">
+      <div class="dialog-heading">
+        <span class="eyebrow">Communication / analyse</span>
+        <h2 id="dialog-title">Le Grand Léjon<span>.</span></h2>
+        <p>Un audit de la communication numérique d’une entreprise.</p>
+      </div>
+      <img alt="Logo du Grand Léjon" class="dialog-image dialog-logo" src="assets/grand-lejon.jpg" />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            Dans le cadre d’une SAE, nous avons analysé le site du Grand Léjon pour identifier ses points
+            forts et les améliorations possibles en visibilité, ergonomie, contenus et cohérence de
+            communication.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Étudier l’entreprise, son positionnement et ses cibles.</li>
+            <li>Examiner la structure, les contenus et l’expérience du site.</li>
+            <li>Comparer la communication de concurrents.</li>
+            <li>Proposer des recommandations concrètes.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Mener une analyse critique, argumenter des recommandations adaptées aux objectifs et
+            structurer la restitution d’un audit en équipe.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce travail m’a donné une méthode plus rigoureuse pour transformer des observations en pistes
+            d’amélioration utiles.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">Outils utilisés <span>Google Docs · Canva</span></p>
+    </template>
+    <template id="detail-podcast">
+      <div class="dialog-heading">
+        <span class="eyebrow">Audio / culture numérique</span>
+        <h2 id="dialog-title">Culture Numérique<span>.</span></h2>
+        <p>Un podcast collectif sur les nouvelles technologies et l’art.</p>
+      </div>
+      <img
+        alt="Vignette du podcast Art &amp; Fact"
+        class="dialog-image dialog-podcast"
+        src="assets/podcast.png"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            En équipe de quatre, nous avons étudié l’impact des technologies numériques sur la création
+            artistique afin de rendre des pratiques contemporaines compréhensibles au plus grand nombre.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Choisir les thèmes et rechercher des artistes et projets.</li>
+            <li>Construire la structure et écrire le script.</li>
+            <li>Enregistrer les voix et le son.</li>
+            <li>Restituer le sujet sous forme de podcast.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Recherche, vulgarisation, écriture pour l’oral, narration sonore et coordination d’une
+            production collective.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            J’ai appris à adapter un sujet complexe au format audio et à rendre mon expression orale plus
+            précise.
+          </p>
+          <a
+            class="text-link"
+            href="https://www.youtube.com/watch?v=6v9C2QARY0U"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Écouter le podcast ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">Outils utilisés <span>Google Docs · Canva</span></p>
+    </template>
+    <template id="detail-voyage">
+      <div class="dialog-heading">
+        <span class="eyebrow">Web design / développement</span>
+        <h2 id="dialog-title">Voyage &amp; destinations<span>.</span></h2>
+        <p>Un site web pour découvrir et comparer différentes destinations touristiques.</p>
+      </div>
+      <img
+        alt="Capture du site web de voyage avec ses cartes de destinations"
+        class="dialog-image"
+        src="assets/site-voyage.jpg"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai développé un site sur le thème du voyage pour présenter plusieurs destinations à travers
+            une interface agréable et fonctionnelle. Le projet m’a permis de travailler les bases du
+            développement web et le parcours des utilisateurs.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Définir le thème et choisir les destinations.</li>
+            <li>Concevoir la structure des pages et des cartes.</li>
+            <li>Organiser les informations pour faciliter la navigation.</li>
+            <li>Intégrer le site en HTML avec le framework CSS Bulma.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Utiliser un framework CSS, structurer des contenus clairs et rendre les informations faciles
+            à parcourir sur une interface web.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            J’ai consolidé mes bases de développement web et appris à mieux organiser les contenus en
+            fonction des besoins des visiteurs.
+          </p>
+        </section>
+        <section>
+          <h3>Découvrir le projet</h3>
+          <p>Retrouvez le site Voyage &amp; destinations en ligne.</p>
+          <a
+            class="text-link"
+            href="https://chiaraguegan.github.io/voyage_guegan_chiara/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Visiter le site Voyage ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">Outils utilisés <span>HTML · CSS · Bulma · VS Code · Figma</span></p>
+    </template>
+    <template id="detail-festivalcom">
+      <div class="dialog-heading">
+        <span class="eyebrow">Communication / événementiel</span>
+        <h2 id="dialog-title">À l’West Fest<span>.</span></h2>
+        <p>
+          Faire connaître un festival multimédia étudiant grâce à une communication suivie pendant
+          plusieurs semaines.
         </p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Définir le concept et les objectifs.</li>
-          <li>Réaliser un wireframe et l’arborescence.</li>
-          <li>Organiser la navigation entre les pages.</li>
-          <li>Intégrer le site en HTML et CSS.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Structurer des contenus compréhensibles, coder une interface et soigner l’ergonomie pour guider les
-          utilisateurs.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet a renforcé ma logique de codage, mon autonomie et ma capacité à résoudre des problèmes concrets de
-          conception.</p>
-      </section>
-      <section>
-        <h3>Découvrir le projet</h3>
-        <p>Explorez le site directement en ligne.</p><a class="text-link"
-          href="https://chiaraguegan.github.io/pokemon_chiara_guegan/" rel="noopener noreferrer" target="_blank">Visiter
-          le site PokéZone ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Figma · VS Code · HTML · CSS</span></p>
-  </template> <template id="detail-westfest">
-    <div class="dialog-heading"><span class="eyebrow">GRAPHISME / COMMUNICATION</span>
-      <h2 id="dialog-title">À l’West Fest<span>.</span></h2>
-      <p>Une affiche pour promouvoir un festival multimédia étudiant.</p>
-    </div>
-    <img alt="Affiche réalisée pour À l’West Fest" class="dialog-image dialog-poster"
-      src="assets/affiche-west-fest.jpg" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai conçu une affiche capable de promouvoir le festival À l’West Fest tout en respectant son identité, ses
-          valeurs et son public. Le visuel devait être immédiatement reconnaissable et donner envie de découvrir
-          l’événement.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Étudier les affiches précédentes et des événements similaires.</li>
-          <li>Créer une première maquette et une version initiale.</li>
-          <li>Recueillir les retours, ajuster la composition et finaliser l’affiche.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Analyser les codes d’une communication événementielle, hiérarchiser les informations et composer un visuel
-          adapté à sa cible.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Le passage par plusieurs versions m’a appris à faire évoluer une création à partir de retours tout en gardant
-          une identité cohérente.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Canva · Photoshop · Illustrator</span></p>
-  </template> <template id="detail-film">
-    <div class="dialog-heading"><span class="eyebrow">AUDIOVISUEL / FICTION</span>
-      <h2 id="dialog-title">Au-delà des apparences<span>.</span></h2>
-      <p>Un court métrage de sensibilisation aux discriminations dans le monde professionnel.</p>
-    </div>
-    <video class="dialog-video" controls="" poster="assets/film-discriminations.jpg" preload="metadata">
-      <source src="assets/court-metrage.mp4" type="video/mp4" />Votre navigateur ne prend pas en charge la vidéo.
-    </video>
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>Avec trois autres étudiants, j’ai réalisé un film de 1 min 40 pour sensibiliser aux inégalités entre les
-          femmes et les hommes, particulièrement au moment d’un entretien d’embauche.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Imaginer le concept lors d’un brainstorming.</li>
-          <li>Écrire un scénario inspiré du rythme narratif de « Bref ».</li>
-          <li>Répartir les rôles et organiser le tournage.</li>
-          <li>Monter une vidéo courte au message clair.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Écriture, mise en scène, narration audiovisuelle, organisation d’équipe et adaptation à un format court.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>J’ai appris à synthétiser un message fort en peu de temps et à faire avancer un projet engagé avec une
-          équipe.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>DaVinci Resolve</span></p>
-  </template> <template id="detail-cavan">
-    <div class="dialog-heading"><span class="eyebrow">STRATÉGIE / TERRITOIRE</span>
-      <h2 id="dialog-title">Destination Cavan<span>.</span></h2>
-      <p>Valoriser une commune de moins de 2 000 habitants auprès de visiteurs européens.</p>
-    </div>
-    <div class="dialog-gallery"><img alt="Couverture du cahier des charges pour Cavan"
-        src="assets/cavan-cahier-des-charges.jpg" /><img alt="Visuel du parcours de découverte de Cavan"
-        src="assets/cavan-parcours.jpg" /></div>
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>En groupe de quatre, nous avons imaginé un projet de découverte d’une petite commune bretonne pour un public
-          de touristes étrangers. Il fallait comprendre le territoire puis présenter une proposition crédible devant des
-          élus.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Choisir la ville et analyser son contexte.</li>
-          <li>Définir le concept en équipe.</li>
-          <li>Rédiger un cahier des charges avec objectifs et contraintes.</li>
-          <li>Rencontrer les maires et défendre la proposition à l’oral.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Recherche territoriale, rédaction d’un cahier des charges, coordination d’équipe et présentation d’un projet
-          à des acteurs institutionnels.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>La rencontre avec les élus m’a aidée à adapter mon discours et à défendre une idée avec davantage de clarté
-          et d’assurance.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Google Docs · Canva</span></p>
-  </template> <template id="detail-audit">
-    <div class="dialog-heading"><span class="eyebrow">COMMUNICATION / ANALYSE</span>
-      <h2 id="dialog-title">Le Grand Léjon<span>.</span></h2>
-      <p>Un audit de la communication numérique d’une entreprise.</p>
-    </div>
-    <img alt="Logo du Grand Léjon" class="dialog-image dialog-logo" src="assets/grand-lejon.jpg" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>Dans le cadre d’une SAE, nous avons analysé le site du Grand Léjon pour identifier ses points forts et les
-          améliorations possibles en visibilité, ergonomie, contenus et cohérence de communication.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Étudier l’entreprise, son positionnement et ses cibles.</li>
-          <li>Examiner la structure, les contenus et l’expérience du site.</li>
-          <li>Comparer la communication de concurrents.</li>
-          <li>Proposer des recommandations concrètes.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Mener une analyse critique, argumenter des recommandations adaptées aux objectifs et structurer la
-          restitution d’un audit en équipe.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce travail m’a donné une méthode plus rigoureuse pour transformer des observations en pistes d’amélioration
-          utiles.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Google Docs · Canva</span></p>
-  </template> <template id="detail-podcast">
-    <div class="dialog-heading"><span class="eyebrow">AUDIO / CULTURE NUMÉRIQUE</span>
-      <h2 id="dialog-title">Culture Numérique<span>.</span></h2>
-      <p>Un podcast collectif sur les nouvelles technologies et l’art.</p>
-    </div>
-    <img alt="Vignette du podcast Art &amp; Fact" class="dialog-image dialog-podcast" src="assets/podcast.png" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>En équipe de quatre, nous avons étudié l’impact des technologies numériques sur la création artistique afin
-          de rendre des pratiques contemporaines compréhensibles au plus grand nombre.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Choisir les thèmes et rechercher des artistes et projets.</li>
-          <li>Construire la structure et écrire le script.</li>
-          <li>Enregistrer les voix et le son.</li>
-          <li>Restituer le sujet sous forme de podcast.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Recherche, vulgarisation, écriture pour l’oral, narration sonore et coordination d’une production collective.
-        </p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>J’ai appris à adapter un sujet complexe au format audio et à rendre mon expression orale plus précise.</p> <a
-          class="text-link" href="https://www.youtube.com/watch?v=6v9C2QARY0U" rel="noopener noreferrer"
-          target="_blank">Écouter le podcast ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Google Docs · Canva</span></p>
-  </template> <template id="detail-voyage">
-    <div class="dialog-heading"><span class="eyebrow">WEB DESIGN / DÉVELOPPEMENT</span>
-      <h2 id="dialog-title">Voyage &amp; destinations<span>.</span></h2>
-      <p>Un site web pour découvrir et comparer différentes destinations touristiques.</p>
-    </div>
-    <img alt="Capture du site web de voyage avec ses cartes de destinations" class="dialog-image"
-      src="assets/site-voyage.jpg" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai développé un site sur le thème du voyage pour présenter plusieurs destinations à travers une interface
-          agréable et fonctionnelle. Le projet m’a permis de travailler les bases du développement web et le parcours
-          des utilisateurs.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Définir le thème et choisir les destinations.</li>
-          <li>Concevoir la structure des pages et des cartes.</li>
-          <li>Organiser les informations pour faciliter la navigation.</li>
-          <li>Intégrer le site en HTML avec le framework CSS Bulma.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Utiliser un framework CSS, structurer des contenus clairs et rendre les informations faciles à parcourir sur
-          une interface web.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>J’ai consolidé mes bases de développement web et appris à mieux organiser les contenus en fonction des
-          besoins des visiteurs.</p>
-      </section>
-      <section>
-        <h3>Découvrir le projet</h3>
-        <p>Retrouvez le site Voyage &amp; destinations en ligne.</p><a class="text-link"
-          href="https://chiaraguegan.github.io/voyage_guegan_chiara/" rel="noopener noreferrer" target="_blank">Visiter
-          le site Voyage ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>HTML · CSS · Bulma · VS Code · Figma</span></p>
-  </template> <template id="detail-festivalcom">
-    <div class="dialog-heading"><span class="eyebrow">COMMUNICATION / ÉVÉNEMENTIEL</span>
-      <h2 id="dialog-title">À l’West Fest<span>.</span></h2>
-      <p>Faire connaître un festival multimédia étudiant grâce à une communication suivie pendant plusieurs semaines.
+      </div>
+      <img
+        alt="Visuel du festival À l’West Fest"
+        class="dialog-image dialog-poster"
+        src="assets/audit-west-fest.jpg"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            Avec mon équipe, nous avons assuré la communication d’À l’West Fest dans la durée, avant
+            l’événement. Il ne s’agissait pas seulement de concevoir une affiche : il fallait maintenir
+            une identité et un message cohérents sur plusieurs semaines.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Définir les messages et les publics du festival.</li>
+            <li>Préparer les visuels et les contenus de communication.</li>
+            <li>Adapter les publications au calendrier jusqu’au jour J.</li>
+            <li>Coordonner les supports pour conserver une identité reconnaissable.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Communication événementielle, planification éditoriale, création de contenus et travail
+            d’équipe sur un projet qui évolue pendant plusieurs semaines.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Cette expérience m’a appris à garder une ligne de communication claire dans la durée et à
+            adapter les contenus aux différentes étapes d’un événement.
+          </p>
+          <a
+            class="text-link"
+            href="https://www.instagram.com/but_mmi_lannion/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Voir le compte Instagram du BUT MMI Lannion ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">
+        Supports <span>Visuels · publications · calendrier de communication</span>
       </p>
-    </div>
-    <img alt="Visuel du festival À l’West Fest" class="dialog-image dialog-poster" src="assets/audit-west-fest.jpg" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>Avec mon équipe, nous avons assuré la communication d’À l’West Fest dans la durée, avant l’événement. Il ne
-          s’agissait pas seulement de concevoir une affiche : il fallait maintenir une identité et un message cohérents
-          sur plusieurs semaines.</p>
+    </template>
+    <template id="detail-bonbons">
+      <div class="dialog-heading">
+        <span class="eyebrow">Web &amp; UI/UX</span>
+        <h2 id="dialog-title">Les Bon-bons<span>.</span></h2>
+        <p>Un prototype de site pour un réseau de boutiques de confiserie, réalisé en binôme.</p>
+      </div>
+      <img
+        alt="Page d’accueil du site Les Bon-bons avec son univers fruité et son logo de bonbon vert"
+        class="dialog-image dialog-site"
+        src="assets/les-bonbons-site.png"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            Notre projet de BUT MMI consistait à imaginer et développer un site de confiserie. L’objectif
+            : permettre aux visiteurs de découvrir les boutiques et leurs produits, tout en prévoyant un
+            espace pour que les gérants suivent les stocks.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Définir l’univers visuel et les parcours des utilisateurs.</li>
+            <li>Concevoir les maquettes et la structure du site.</li>
+            <li>Développer les pages du catalogue, des boutiques et du panier.</li>
+            <li>Préparer les données et les pages de gestion des stocks.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Conception UI/UX, intégration web, organisation des données, développement PHP et JavaScript,
+            et travail à deux sur un prototype complet.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a appris à relier l’identité graphique d’une marque à des fonctionnalités
+            concrètes, en pensant à la fois aux clients et aux gérants.
+          </p>
+          <a
+            class="text-link"
+            href="https://chiaraguegan.github.io/les-bonbons/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Visiter le site Les Bon-bons ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>Figma · HTML · CSS · PHP · JavaScript · SQL</span>
+      </p>
+    </template>
+    <template id="detail-novacook">
+      <div class="dialog-heading">
+        <span class="eyebrow">Stratégie &amp; audiovisuel</span>
+        <h2 id="dialog-title">Novacook<span>.</span></h2>
+        <p>Une simulation d’entreprise devenue une publicité vidéo de 45 secondes.</p>
+      </div>
+      <video class="dialog-video" controls="" poster="assets/novacook-miniature.jpg" preload="metadata">
+        <source src="assets/novacook-publicite.mp4" type="video/mp4" />
+        Votre navigateur ne prend pas en charge la lecture de cette vidéo.
+      </video>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            Pendant trois jours, nous avons dirigé des entreprises fictives dans un logiciel de
+            simulation. Nous avons pris des décisions sur le produit, son prix et sa communication selon
+            les résultats et le budget disponible. Nous avons ensuite choisi une année de cette
+            simulation pour construire une campagne Novacook.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Analyser la cible et les décisions prises dans la simulation.</li>
+            <li>Choisir un message adapté au budget de communication.</li>
+            <li>Écrire et tourner une publicité sur deux jours.</li>
+            <li>Consacrer plusieurs heures au montage pour aboutir à un film d’environ 45 secondes.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Ma participation</h3>
+          <p>
+            J’ai participé au projet collectif et joué dans la publicité. Le film relie l’idée d’un
+            appareil de cuisine simple à une histoire courte, du problème quotidien à son dénouement.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a montré comment une stratégie, des choix budgétaires et une production
+            audiovisuelle peuvent servir un même message. Le tournage et le montage ont demandé une
+            coordination précise de l’équipe.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">
+        Format <span>Simulation d’entreprise · campagne · tournage · montage vidéo</span>
+      </p>
+    </template>
+    <template id="detail-escape-game">
+      <div class="dialog-heading">
+        <span class="eyebrow">Projet de première / découverte du web</span>
+        <h2 id="dialog-title">Escape game informatique<span>.</span></h2>
+        <p>Un jeu en ligne créé en première pour apprendre les bases du HTML.</p>
+      </div>
+      <div
+        aria-label="Visuel de l’escape game informatique"
+        class="escape-preview escape-dialog-preview"
+      >
+        <span class="escape-preview-top">PROJET DE PREMIÈRE <span>HTML / 01</span></span
+        ><strong>ESCAPE<br /><em>GAME</em><span class="escape-cursor">_</span></strong
+        ><span class="escape-preview-bottom">INFORMATIQUE <span>→ ENTRER DANS LE JEU</span></span>
+      </div>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai réalisé cet escape game sur le thème de l’informatique quand j’étais en classe de
+            première. C’était l’occasion de découvrir comment construire un site et de mettre en pratique
+            mes premières notions de HTML.
+          </p>
+        </section>
+        <section>
+          <h3>Ce que j’ai travaillé</h3>
+          <p>
+            La structure des pages, l’organisation du contenu et la manière de guider une personne dans
+            une expérience interactive sur le web.
+          </p>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Comprendre les bases du HTML, donner une structure claire aux contenus et réfléchir au
+            parcours de la personne qui joue.
+          </p>
+        </section>
+        <section>
+          <h3>Découvrir le projet</h3>
+          <p>Ce premier site montre mes débuts dans la création web.</p>
+          <a
+            class="text-link"
+            href="https://hilarious-profiterole-8f4a21.netlify.app/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Jouer à l’escape game ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">
+        Premiers outils <span>HTML · organisation des pages · navigation</span>
+      </p>
+    </template>
+    <template id="detail-dithyrambos">
+      <div class="dialog-heading">
+        <span class="eyebrow">Graphisme / identité visuelle</span>
+        <h2 id="dialog-title">Dithyrambos<span>.</span></h2>
+        <p>Un logo pour un projet autour des vins naturels.</p>
+      </div>
+      <img
+        alt="Logo Dithyrambos en format vertical"
+        class="dialog-image dialog-contained dialog-poster"
+        src="assets/logo-dithyrambos-vertical.png"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai réalisé un logo pour Dithyrambos, un projet autour des vins naturels. L’objectif était
+            de créer une identité visuelle reconnaissable, en associant l’univers du vin à une
+            composition graphique originale et expressive.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Analyser le nom et l’univers de la marque.</li>
+            <li>Rechercher des idées graphiques et typographiques.</li>
+            <li>Concevoir un symbole inspiré du vin et du verre.</li>
+            <li>Finaliser le logo avec une palette rouge, noire et blanche.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Concevoir une identité visuelle, travailler la typographie, associer des formes et des
+            couleurs et créer un logo identifiable.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a permis de développer ma créativité et de mieux comprendre comment traduire
+            l’univers d’une marque à travers un symbole graphique.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>Création graphique · typographie · composition</span>
+      </p> </template
+    ><template id="detail-pollution">
+      <div class="dialog-heading">
+        <span class="eyebrow">Développement web / présentation interactive</span>
+        <h2 id="dialog-title">Pollution plastique<span>.</span></h2>
+        <p>Une présentation interactive sur la pollution plastique dans les océans.</p>
+      </div>
+      <img
+        alt="Illustration du poisson et de la pollution marine"
+        class="dialog-image dialog-contained"
+        src="assets/pollution-marine.png"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai développé une présentation interactive sur la pollution plastique dans les océans.
+            L’objectif était d’expliquer les origines et les conséquences de cette pollution à travers
+            une expérience visuelle, animée et accessible.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Rechercher et organiser les informations sur la pollution marine.</li>
+            <li>Définir les différentes parties de la présentation.</li>
+            <li>Concevoir les illustrations et les éléments graphiques.</li>
+            <li>Intégrer les contenus et les transitions avec Impress.js.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Structurer une présentation numérique, intégrer des animations, utiliser HTML, CSS et
+            JavaScript et organiser une narration visuelle.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a permis de découvrir une nouvelle manière de présenter des informations, en
+            associant développement web, animations et communication visuelle.
+          </p>
+        </section>
+        <section>
+          <h3>Découvrir le projet</h3>
+          <p>Retrouvez le projet directement en ligne.</p>
+          <a
+            class="text-link"
+            href="https://chiaraguegan.github.io/polution_marine_chiara_guegan/#/intro"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Visiter la présentation Pollution marine ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>HTML · CSS · JavaScript · Impress.js</span>
+      </p> </template
+    ><template id="detail-depliant">
+      <div class="dialog-heading">
+        <span class="eyebrow">Graphisme / communication print</span>
+        <h2 id="dialog-title">Dépliant BUT MMI<span>.</span></h2>
+        <p>Un dépliant pour faire découvrir le BUT MMI de Lannion.</p>
+      </div>
+      <section
+        class="interactive-visual brochure-viewer"
+        data-fold-step="0"
+        data-paper-side="recto"
+        aria-label="Déplier le document BUT MMI"
+      >
+        <div class="brochure-stage" aria-hidden="true">
+          <span class="brochure-panel brochure-left"></span
+          ><span class="brochure-panel brochure-middle"></span
+          ><span class="brochure-panel brochure-right"></span>
+        </div>
+        <p class="brochure-caption" aria-live="polite">Dépliant fermé · Couverture</p>
+        <div class="brochure-actions">
+          <button type="button" data-fold-action>Ouvrir la couverture</button
+          ><button type="button" data-flip-action hidden>Voir le recto</button>
+        </div>
+        <div class="brochure-links">
+          <a href="assets/depliant-mmi-recto.png" target="_blank" rel="noopener noreferrer"
+            >Recto en grand ↗</a
+          ><a href="assets/depliant-mmi-verso.png" target="_blank" rel="noopener noreferrer"
+            >Verso en grand ↗</a
+          >
+        </div>
       </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Définir les messages et les publics du festival.</li>
-          <li>Préparer les visuels et les contenus de communication.</li>
-          <li>Adapter les publications au calendrier jusqu’au jour J.</li>
-          <li>Coordonner les supports pour conserver une identité reconnaissable.</li>
-        </ol>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai conçu un dépliant de présentation du BUT MMI de Lannion, destiné aux futurs étudiants et
+            aux partenaires. L’objectif était de valoriser la formation et ses débouchés à travers un
+            support imprimé clair, attractif et professionnel.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Analyser les contenus et les contraintes du dépliant.</li>
+            <li>Réaliser une maquette et organiser les six volets.</li>
+            <li>Définir une identité graphique et une hiérarchie visuelle.</li>
+            <li>Intégrer les textes, illustrations et photographies.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Concevoir une mise en page imprimée, hiérarchiser les informations, travailler les couleurs
+            et la typographie et respecter des contraintes techniques.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a appris à organiser une grande quantité d’informations sur un espace limité,
+            tout en conservant une identité visuelle cohérente.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>Mise en page · typographie · infographie</span>
+      </p> </template
+    ><template id="detail-arbres">
+      <div class="dialog-heading">
+        <span class="eyebrow">Développement web / intégration</span>
+        <h2 id="dialog-title">Arbres remarquables<span>.</span></h2>
+        <p>Une carte interactive pour explorer les arbres remarquables des Côtes-d’Armor.</p>
+      </div>
+      <img
+        alt="Capture de la carte des arbres remarquables"
+        class="dialog-image dialog-contained"
+        src="assets/arbres-remarquables.png"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai développé une carte interactive présentant les arbres remarquables des Côtes-d’Armor.
+            L’objectif était de rendre des données géographiques accessibles et de permettre aux
+            utilisateurs de découvrir les caractéristiques de chaque arbre.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Récupérer les données des arbres depuis une API.</li>
+            <li>Créer la structure de la page en HTML et CSS.</li>
+            <li>Intégrer une carte interactive avec Leaflet.</li>
+            <li>Afficher les informations des arbres au clic sur les marqueurs.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Manipuler des données JSON, utiliser une API, intégrer une bibliothèque JavaScript et créer
+            des interactions avec les utilisateurs.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a permis de mieux comprendre l’utilisation des API et de développer mes
+            compétences en JavaScript à travers une application concrète.
+          </p>
+        </section>
+        <section>
+          <h3>Découvrir le projet</h3>
+          <p>Retrouvez le projet directement en ligne.</p>
+          <a
+            class="text-link"
+            href="https://chiaraguegan.github.io/projet_chiara_guegan/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Visiter la carte des arbres remarquables ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>HTML · CSS · JavaScript · Leaflet · API</span>
+      </p> </template
+    ><template id="detail-curiopop">
+      <div class="dialog-heading">
+        <span class="eyebrow">Web design / WordPress / communication</span>
+        <h2 id="dialog-title">Curio Pop<span>.</span></h2>
+        <p>Un site WordPress pour découvrir la culture populaire et des sujets insolites.</p>
+      </div>
+      <img
+        alt="Logo coloré Curio Pop"
+        class="dialog-image dialog-contained"
+        src="assets/curio-pop.png"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai participé à la création de Curio Pop, un site WordPress consacré à la culture populaire
+            et aux sujets insolites. L’objectif était de proposer un espace de découverte agréable, avec
+            des contenus organisés en différentes catégories.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Définir le concept et les thématiques du site.</li>
+            <li>Organiser les rubriques et la navigation.</li>
+            <li>Concevoir la présentation visuelle des pages.</li>
+            <li>Intégrer les contenus et personnaliser le site sur WordPress.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Utiliser WordPress, organiser une arborescence, structurer des contenus éditoriaux et
+            concevoir une interface adaptée à la lecture.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a permis de développer mes compétences sur WordPress et de mieux comprendre
+            l'importance de l'organisation des contenus dans un site éditorial.
+          </p>
+        </section>
+        <section>
+          <h3>Découvrir le projet</h3>
+          <p>Retrouvez le projet directement en ligne.</p>
+          <a
+            class="text-link"
+            href="https://curiopop.wordpress.com/menu/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Visiter Curio Pop ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>WordPress · création de contenus · web design</span>
+      </p> </template
+    ><template id="detail-science">
+      <div class="dialog-heading">
+        <span class="eyebrow">Graphisme / infographie / vulgarisation</span>
+        <h2 id="dialog-title">La lumière et nos aliments<span>.</span></h2>
+        <p>Une affiche scientifique pour la Fête de la science 2026.</p>
+      </div>
+      <img
+        alt="Affiche scientifique La lumière au service de nos aliments"
+        class="dialog-image dialog-contained dialog-poster dialog-dark"
+        src="assets/affiche-science.png"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai réalisé une affiche pour la Fête de la science 2026 sur la spectroscopie d’absorption.
+            L’objectif était d’expliquer cette technique scientifique et ses applications alimentaires à
+            travers un support visuel accessible et attractif.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Rechercher et sélectionner les informations scientifiques.</li>
+            <li>Organiser les explications et les différentes étapes du phénomène.</li>
+            <li>Définir une identité graphique inspirée du spectre lumineux.</li>
+            <li>Intégrer les illustrations, schémas et textes explicatifs.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Vulgariser des informations complexes, créer une infographie, hiérarchiser les contenus et
+            associer illustrations et typographie.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a appris à transformer un sujet scientifique complexe en un support visuel
+            compréhensible, tout en développant mon sens de la composition graphique.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>Infographie · mise en page · création visuelle</span>
+      </p> </template
+    ><template id="detail-tregor-cinema">
+      <div class="dialog-heading">
+        <span class="eyebrow">Audiovisuel / stop motion / communication</span>
+        <h2 id="dialog-title">Trégor Cinéma - Vœux 2027<span>.</span></h2>
+        <p>Une vidéo de vœux en stop motion imaginée pour l’association Trégor Cinéma.</p>
+      </div>
+      <video
+        class="dialog-video"
+        controls=""
+        playsinline=""
+        preload="metadata"
+        poster="assets/tregor-cinema-miniature.jpg"
+      >
+        <source src="assets/video_stop_motion.mp4" type="video/mp4" />
+        Votre navigateur ne prend pas en charge la lecture de cette vidéo.
+      </video>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            Dans le cadre d’un projet de BUT MMI, nous avons imaginé une vidéo de vœux pour Trégor
+            Cinéma. L’objectif était de souhaiter une bonne année 2027 aux partenaires et aux publics de
+            l’association, avec un format créatif adapté aux réseaux sociaux et à l’envoi par mail.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Analyser le brief, les valeurs et les publics de l’association.</li>
+            <li>Imaginer un concept et préparer le scénario ainsi que les éléments visuels.</li>
+            <li>Photographier les différentes étapes pour créer l’animation en stop motion.</li>
+            <li>Assembler les images et réaliser le montage de la vidéo de vœux.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Conception d’un concept audiovisuel, écriture d’un scénario, préparation d’un tournage,
+            animation image par image, montage vidéo et travail en équipe.
+          </p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>
+            Ce projet m’a permis d’explorer la technique du stop motion et de comprendre comment
+            transmettre un message de communication à travers une vidéo courte, tout en respectant
+            l’identité d’une association.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils utilisés <span>Scénario · photographie · stop motion · montage vidéo</span>
+      </p>
+    </template>
+    <template id="detail-kult">
+      <div class="dialog-heading">
+        <span class="eyebrow">Design d’interface</span>
+        <h2 id="dialog-title">KULT Studios</h2>
+        <p>Une interface pour découvrir les spectacles de cinq salles du Trégor.</p>
+      </div>
+      <section
+        class="interactive-visual device-viewer"
+        data-device-viewer="kult"
+        aria-label="Parcours des écrans de KULT Studios"
+      >
+        <div class="preview-switch" role="group" aria-label="Type d’écran">
+          <button type="button" data-device-mode="maquettes" aria-pressed="true">Maquettes</button
+          ><button type="button" data-device-mode="wireframes" aria-pressed="false">Wireframes</button>
+        </div>
+        <div class="device-stage" aria-hidden="true">
+          <div class="device device-before"></div>
+          <div class="device device-current"></div>
+          <div class="device device-after"></div>
+        </div>
+        <div class="preview-navigation">
+          <button type="button" data-screen-step="-1" aria-label="Écran précédent">←</button>
+          <p class="preview-caption" aria-live="polite"></p>
+          <button type="button" data-screen-step="1" aria-label="Écran suivant">→</button>
+        </div>
+        <a
+          class="preview-original"
+          href="assets/kult-maquettes.webp"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Voir la planche complète ↗</a
+        >
       </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Communication événementielle, planification éditoriale, création de contenus et travail d’équipe sur un
-          projet qui évolue pendant plusieurs semaines.</p>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai conçu en équipe une interface pour découvrir la programmation de cinq salles
+            de spectacles du Trégor. Le public peut partir d’une date, d’un genre ou d’une salle, même
+            sans idée de sortie précise.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>
+              Recenser les informations disponibles sur les sites des salles et comparer des plateformes
+              de réservation.
+            </li>
+            <li>Définir deux parcours, celui d’un visiteur occasionnel et celui d’une abonnée.</li>
+            <li>Organiser la recherche, les résultats et les fiches spectacle en wireframes.</li>
+            <li>Créer les maquettes finales dans Figma et relier les écrans du parcours.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Ce que montre la maquette</h3>
+          <p>
+            Depuis l’accueil, on peut chercher par genre, date, lieu, prix ou horaire. Une fiche réunit
+            les infos pratiques et l’accès à la réservation. L’agenda commun, les favoris et la roue
+            surprise donnent d’autres façons de trouver une sortie.
+          </p>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Analyse de l’existant, hiérarchisation des fonctionnalités, parcours utilisateurs, wireframes
+            et conception d’une interface mobile.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils et méthodes <span>Figma · Benchmark · Wireframes · Maquettes</span>
+      </p>
+    </template>
+    <template id="detail-peche-a-pied">
+      <div class="dialog-heading">
+        <span class="eyebrow">Design d’expérience</span>
+        <h2 id="dialog-title">Pêche à pied</h2>
+        <p>Une application mobile imaginée pour préparer une sortie de pêche à pied.</p>
+      </div>
+      <section
+        class="interactive-visual device-viewer"
+        data-device-viewer="peche"
+        aria-label="Parcours des écrans de Pêche à pied"
+      >
+        <p class="preview-mode-label">Wireframes</p>
+        <div class="device-stage" aria-hidden="true">
+          <div class="device device-before"></div>
+          <div class="device device-current"></div>
+          <div class="device device-after"></div>
+        </div>
+        <div class="preview-navigation">
+          <button type="button" data-screen-step="-1" aria-label="Écran précédent">←</button>
+          <p class="preview-caption" aria-live="polite"></p>
+          <button type="button" data-screen-step="1" aria-label="Écran suivant">→</button>
+        </div>
+        <a
+          class="preview-original"
+          href="assets/peche-a-pied.webp"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Voir la planche complète ↗</a
+        >
       </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Cette expérience m’a appris à garder une ligne de communication claire dans la durée et à adapter les
-          contenus aux différentes étapes d’un événement.</p> <a class="text-link"
-          href="https://www.instagram.com/but_mmi_lannion/" rel="noopener noreferrer" target="_blank">Voir le compte
-          Instagram du BUT MMI Lannion ↗</a>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai imaginé en équipe une application mobile pour les débutants et les
+            pêcheurs occasionnels. Notre usager type connaît peu le littoral et a besoin de savoir où
+            aller, quand partir et ce qu’il peut pêcher.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Comparer les outils qui donnent les marées, les spots et la réglementation.</li>
+            <li>
+              Repérer les difficultés avant, pendant et après une sortie dans une carte du parcours
+              utilisateur.
+            </li>
+            <li>
+              Prioriser les fonctionnalités utiles sur le terrain.
+            </li>
+            <li>Réaliser les wireframes de l’application mobile.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Du parcours à l’écran</h3>
+          <p>
+            La carte aide à repérer un spot. Les écrans de préparation regroupent les marées, le matériel
+            et les consignes. Pendant la sortie, l’utilisateur peut chercher une espèce et accéder aux
+            informations de sécurité.
+          </p>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Benchmark, analyse des besoins, cartographie d’un parcours et conception de wireframes
+            adaptés à des usages en extérieur.
+          </p>
+        </section>
+      </div>
+      <p class="project-tools">
+        Outils et méthodes <span>Figma · Benchmark · Parcours utilisateur · Wireframes</span>
+      </p>
+    </template>
+    <template id="detail-booktube">
+      <div class="dialog-heading">
+        <span class="eyebrow">Vidéo et expression orale</span>
+        <h2 id="dialog-title">Booktube - Le Crime de l’Orient-Express</h2>
+        <p>Une vidéo pour donner envie de lire le roman d’Agatha Christie.</p>
+      </div>
+      <video
+        class="dialog-video"
+        controls
+        playsinline
+        preload="metadata"
+        poster="assets/booktube-cover.webp"
+      >
+        <source src="assets/booktube-orient-express.mp4" type="video/mp4" />
+      </video>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai choisi Le Crime de l’Orient-Express d’Agatha Christie pour réaliser une présentation
+            vidéo. L’objectif était de partager mon avis et de donner envie de lire le roman tout en
+            préservant le suspense de l’enquête.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Préparer le résumé, choisir un extrait et construire mon avis de lecture.</li>
+            <li>Travailler l’accroche et préparer une mise en scène inspirée du train et de l’enquête.</li>
+            <li>Tourner la présentation face caméra et réaliser les plans d’ambiance.</li>
+            <li>Monter la vidéo et ajouter les ambiances sonores.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>Écrire pour l’oral, présenter un avis de lecture face caméra et synchroniser les images avec les ambiances sonores.</p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>J’ai appris à choisir ce que je pouvais dévoiler de l’enquête. Les bruits du train et la lecture d’un extrait m’ont permis d’installer le suspense sans révéler la suite du roman.</p>
+        </section>
+      </div>
+      <p class="project-tools">Outils et méthodes <span>Écriture · Tournage · Montage vidéo</span></p>
+    </template>
+    <template id="detail-locfit">
+      <div class="dialog-heading">
+        <span class="eyebrow">Développement web</span>
+        <h2 id="dialog-title">Locfit</h2>
+        <p>Un site de location de matériel sportif réalisé en équipe.</p>
+      </div>
+      <img
+        class="dialog-image dialog-contained"
+        src="assets/locfit.webp"
+        alt="Page d’accueil de Locfit avec une recherche et un accès aux équipements"
+      />
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            J’ai développé Locfit en équipe, un site de location de matériel
+            sportif. Le parcours va de la consultation d’un produit à sa réservation, puis au suivi de la
+            location.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Concevoir et intégrer la page d’accueil du site.</li>
+            <li>Développer la création et la gestion des comptes clients.</li>
+            <li>Mettre en place la création des comptes agents.</li>
+            <li>Développer la gestion et le suivi des locations.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Fonctionnalités</h3>
+          <p>
+            Le client consulte le catalogue et ses locations. Les agents disposent d’un espace pour
+            suivre les retours et gérer les produits. L’application vérifie les disponibilités par date,
+            calcule les tarifs et simule le paiement.
+          </p>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>
+            Développement côté serveur, création de vues EJS, gestion de sessions et intégration à une
+            base de données MySQL.
+          </p>
+        </section>
+        <section>
+          <h3>Découvrir le projet</h3>
+          <a class="text-link" href="https://chiaraguegan.github.io/locfit/" target="_blank" rel="noopener noreferrer"
+            >Visiter le site Locfit ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">Outils et méthodes <span>Node.js · Express · EJS · MySQL</span></p>
+    </template>
+    <template id="detail-arche">
+      <div class="dialog-heading">
+        <span class="eyebrow">Documentaire</span>
+        <h2 id="dialog-title">L’Arche La Belle Porte</h2>
+        <p>Trois minutes dans le quotidien de l’association, entre jardin et atelier de mosaïque.</p>
+      </div>
+      <video class="dialog-video" controls playsinline preload="metadata" poster="assets/realisations/arche.jpg" src="assets/realisations/arche.mp4"></video>
+      <div class="project-story">
+        <section><h3>Contexte</h3><p>En cours d’audiovisuel, nous avons réalisé un court documentaire sur L’Arche La Belle Porte. Au montage, j’ai construit le récit autour d’une interview tournée dans le jardin.</p></section>
+        <section><h3>Étapes de travail</h3><ol><li>Définir un angle et préparer des questions ouvertes sur la vie de l’association.</li><li>Filmer l’entretien et les activités sur place.</li><li>Sélectionner les passages qui font avancer le récit et raccorder les plans de coupe à la parole.</li><li>Ajuster le niveau des voix et des sons d’ambiance pour garder l’entretien audible.</li></ol></section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>Préparer une interview, sélectionner les extraits qui structurent un récit documentaire et raccorder les plans de coupe à la parole.</p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>J’ai appris à laisser une réponse se poursuivre sur d’autres images. Quand on passe du jardin à l’atelier de mosaïque, la voix de l’interviewée relie les deux lieux et laisse le temps de suivre les gestes à l’écran.</p>
+        </section>
+      </div>
+      <p class="project-tools">Réalisation <span>Interview · Montage documentaire</span></p>
+    </template>
+    <template id="detail-traiteur">
+      <div class="dialog-heading">
+        <span class="eyebrow">Audiovisuel</span>
+        <h2 id="dialog-title">En cuisine avec Boco Lokko</h2>
+        <p>Un portrait vidéo du traiteur de Louannec en 1 min 42.</p>
+      </div>
+      <video class="dialog-video" controls playsinline preload="metadata" poster="assets/realisations/traiteur.jpg" src="assets/realisations/traiteur.mp4"></video>
+      <div class="project-story">
+        <section><h3>Contexte</h3><p>En deuxième année de BUT MMI, nous devions présenter notre partenaire en moins de deux minutes. Nous avons tourné dans les cuisines de Boco Lokko pour montrer qui prépare les plats et comment.</p></section>
+        <section><h3>Étapes de travail</h3><ol><li>Préparer les questions de l’entretien et repérer les gestes à filmer.</li><li>Tourner l’interview dans la cuisine et filmer la préparation des bouchées.</li><li>Alterner témoignage, carte du territoire et plans de dressage au montage.</li></ol></section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>Préparer un tournage en équipe, cadrer une interview sur le lieu de travail et varier les échelles de plans au montage.</p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>En passant du plan large de la cuisine au gros plan sur le dressage des bouchées, j’ai compris quels détails filmer pour illustrer les propos de la personne interviewée.</p>
+        </section>
+      </div>
+      <p class="project-tools">Réalisation <span>Travail en équipe · Tournage · Montage</span></p>
+    </template>
+    <template id="detail-blender">
+      <div class="dialog-heading">
+        <span class="eyebrow">Graphisme 3D</span>
+        <h2 id="dialog-title">Noël en 3D</h2>
+        <p>Un sapin, trois cadeaux et un feu de cheminée modélisés dans Blender.</p>
+      </div>
+      <a href="assets/realisations/blender.png" target="_blank" rel="noopener"><img class="full-art" src="assets/realisations/blender.png" alt="Un sapin, trois cadeaux et un feu de cheminée modélisés dans Blender."></a>
+      <div class="project-story">
+        <section><h3>Contexte</h3><p>Pour une évaluation de 3D en BUT MMI, j’ai créé une scène de Noël. Je voulais que la lumière du foyer attire le regard jusque sur les paquets au premier plan.</p></section>
+        <section><h3>Étapes de travail</h3><ol><li>Composer le sapin avec des cônes superposés et construire la cheminée à partir de volumes simples.</li><li>Ajouter les boules, les rubans et les bûches, puis régler les matériaux.</li><li>Placer la caméra et ajuster les sources de lumière avant le rendu final.</li></ol></section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>Modéliser des objets à partir de formes simples dans Blender, régler les matériaux et composer une scène en plaçant la caméra et les lumières.</p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>J’ai appris à doser la lumière du foyer. Ses reflets sur le sol et les boules du sapin donnent du relief à la scène tout en gardant les cadeaux visibles au premier plan.</p>
+        </section>
+      </div>
+      <p class="project-tools">Réalisation <span>Blender · Modélisation · Matériaux · Éclairage</span></p>
+    </template>
+    <template id="detail-logo-boco">
+      <div class="dialog-heading">
+        <span class="eyebrow">Graphisme</span>
+        <h2 id="dialog-title">Boco Lokko - Prototype de logo</h2>
+        <p>Trois déclinaisons du logo sur fond noir, blanc et vert.</p>
+      </div>
+      <a href="assets/realisations/logo-boco.png" target="_blank" rel="noopener"><img class="full-art" src="assets/realisations/logo-boco.png" alt="Trois déclinaisons du logo sur fond noir, blanc et vert."></a>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>Boco Lokko est une entreprise de traiteur installée à Louannec, près de Lannion. Elle propose notamment des plats cuisinés en bocaux, disponibles en distributeur. Dans le cadre de notre formation en BUT MMI, nous avons réalisé plusieurs projets pour l’entreprise, dont une vidéo de présentation tournée dans ses cuisines.</p>
+          <p>Pour son identité visuelle, nous avons exploré plusieurs pistes. Ce prototype reprend le bocal pour que l’on reconnaisse le produit dès la première lecture du nom.</p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Repérer les éléments qui caractérisent Boco Lokko, du contenant en verre à la cuisine préparée sur place.</li>
+            <li>Esquisser la silhouette du bocal et répartir « Boco » et « Lokko » sur deux lignes pour en former le corps.</li>
+            <li>Choisir des lettres épaisses et arrondies, puis prolonger la base du L pour dessiner le fond du bocal.</li>
+            <li>Ajouter le couvercle et les reflets du verre, puis comparer la lisibilité sur fond noir, blanc et vert.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>Transformer une idée en signe graphique, travailler le dessin des lettres et adapter un logo à plusieurs fonds en conservant un contraste suffisant.</p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>J’ai appris à simplifier un dessin en faisant jouer deux rôles aux lettres. Une fois le nom composé sur deux lignes, le couvercle et le prolongement du L suffisaient à faire reconnaître le bocal.</p>
+        </section>
+      </div>
+      <p class="project-tools">Réalisation <span>Identité visuelle · Typographie · Déclinaisons</span></p>
+    </template>
+    <template id="detail-boco-lokko">
+      <div class="dialog-heading">
+        <span class="eyebrow">Audiovisuel · Communication</span>
+        <h2 id="dialog-title">Noël chez Boco Lokko</h2>
+        <p>Une vidéo personnelle réalisée hors cours pour les fêtes.</p>
+      </div>
+      <video
+        class="dialog-video boco-video"
+        controls
+        playsinline
+        preload="metadata"
+        poster="assets/boco-plan-noel.jpg"
+      >
+        <source src="assets/boco-lokko-noel.mp4" type="video/mp4" />
+      </video>
+      <div class="project-story">
+        <section>
+          <h3>Contexte</h3>
+          <p>
+            En dehors des cours, j’ai réalisé une vidéo pour présenter le menu de Noël de Boco Lokko, traiteur à Louannec. Je voulais montrer le travail en cuisine avant de dévoiler les plats de fête.
+          </p>
+        </section>
+        <section>
+          <h3>Étapes de travail</h3>
+          <ol>
+            <li>Identifier les besoins de Boco Lokko pour sa communication de Noël.</li>
+            <li>Préparer le déroulé de la vidéo autour des coulisses de la préparation des plats.</li>
+            <li>Tourner les prises de parole, les gestes de cuisine et les gros plans sur les plats.</li>
+            <li>Monter la vidéo au format vertical, puis intégrer la musique, les sous-titres et les informations de commande.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>Compétences développées</h3>
+          <p>Construire une vidéo verticale, rythmer le montage avec la musique et intégrer des sous-titres lisibles sur téléphone.</p>
+        </section>
+        <section>
+          <h3>Bilan</h3>
+          <p>En regardant la vidéo sans le son, j’ai pu vérifier si les plats et les modalités de commande restaient compréhensibles. Ce test m’a appris à laisser assez de temps pour lire les informations à l’écran.</p>
+        </section>
+        <section>
+          <h3>Découvrir le partenaire</h3>
+          <a
+            class="text-link"
+            href="https://www.bocolokko-traiteur-tregor.fr/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Découvrir Boco Lokko ↗</a
+          >
+        </section>
+      </div>
+      <p class="project-tools">
+        Format <span>Vidéo verticale · Projet personnel · Montage et sous-titrage</span>
+      </p>
+    </template>
+    <template id="detail-expertises"
+      ><section aria-labelledby="dialog-title" class="section expertise-section" id="expertises">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">BUT 2 MMI · Lannion</p>
+              <h2 id="dialog-title">Mes compétences</h2>
+            </div>
+            <p class="section-intro">
+              Une formation transversale qui me permet de passer de l’idée à la réalisation.
+            </p>
+          </div>
+          <div class="expertise-grid">
+            <div class="expertise-card">
+              <span aria-hidden="true" class="expertise-icon">⌘</span><span class="expertise-n">01</span>
+              <h3>Web &amp; UI/UX</h3>
+              <p>
+                Structurer l’information, dessiner des wireframes, créer des maquettes et intégrer des
+                interfaces accessibles et responsives.
+              </p>
+              <span class="skill-list">HTML / CSS · JavaScript · Figma · WordPress</span>
+            </div>
+            <div class="expertise-card">
+              <span aria-hidden="true" class="expertise-icon"
+                ><svg aria-hidden="true" class="star-icon" viewbox="0 0 24 24">
+                  <use href="#icon-star"></use></svg></span
+              ><span class="expertise-n">02</span>
+              <h3>Graphisme</h3>
+              <p>
+                Construire une identité visuelle, travailler la typographie et composer des affiches ou
+                des contenus pour les réseaux sociaux.
+              </p>
+              <span class="skill-list">Illustrator · Photoshop · Canva · Blender</span>
+            </div>
+            <div class="expertise-card">
+              <span aria-hidden="true" class="expertise-icon">◉</span><span class="expertise-n">03</span>
+              <h3>Audiovisuel</h3>
+              <p>
+                Écrire un scénario et un storyboard, cadrer et enregistrer, puis monter un récit rythmé
+                en image et en son.
+              </p>
+              <span class="skill-list">DaVinci Resolve · CapCut · storyboard</span>
+            </div>
+            <div class="expertise-card">
+              <span aria-hidden="true" class="expertise-icon">✎</span><span class="expertise-n">04</span>
+              <h3>Communication</h3>
+              <p>
+                Analyser une cible, auditer des supports, formuler des recommandations et bâtir une
+                stratégie de diffusion cohérente.
+              </p>
+              <span class="skill-list">Stratégie · audit · contenus</span>
+            </div>
+            <div class="expertise-card">
+              <span aria-hidden="true" class="expertise-icon">◷</span><span class="expertise-n">05</span>
+              <h3>Gestion de projet</h3>
+              <p>
+                Définir des objectifs, répartir les rôles, planifier les étapes et adapter le travail
+                collectif aux contraintes et aux retours.
+              </p>
+              <span class="skill-list">Cahier des charges · organisation · équipe</span>
+            </div>
+            <div class="expertise-card">
+              <span aria-hidden="true" class="expertise-icon"
+                ><svg aria-hidden="true" class="star-icon" viewbox="0 0 24 24">
+                  <use href="#icon-star"></use></svg></span
+              ><span class="expertise-n">06</span>
+              <h3>Identité visuelle</h3>
+              <p>
+                Associer couleurs, formes et messages pour rendre un projet reconnaissable sur ses
+                différents supports.
+              </p>
+              <span class="skill-list">Recherche · direction artistique · déclinaisons</span>
+            </div>
+          </div>
+        </div>
+      </section></template
+    >
+    <template id="detail-apropos"
+      ><section aria-labelledby="dialog-title" class="section about-section wrap" id="apropos">
+        <div class="about-visual">
+          <div class="about-frame">
+            <img
+              alt="Chiara souriante en terrasse"
+              class="about-photo"
+              src="assets/photos/photo-9858.jpg"
+            />
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">À propos</p>
+          <h2 id="dialog-title">Moi, c’est Chiara.</h2>
+          <p class="about-lead">
+            Je suis Chiara, étudiante en 2e année de BUT Métiers du Multimédia et de l’Internet à l’IUT
+            de Lannion.
+          </p>
+          <p>
+            J’aime comprendre comment les choses fonctionnent, imaginer des solutions et les rendre
+            visibles. La mosaïque, transmise par ma mère, m’a appris la patience et le soin du détail :
+            assembler pièce après pièce jusqu’à former un tout.
+          </p>
+          <p>
+            Sur un terrain de basket, mon rôle d’arbitre m’apprend à décider, communiquer et garder mon
+            calme. Dans un projet créatif, je retrouve ce même plaisir de construire avec les autres.
+          </p>
+          <div class="about-highlights">
+            <div>
+              <span aria-hidden="true" class="path-icon"
+                ><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24">
+                  <path
+                    d="M3 21h18M5 21V6l7-3 7 3v15M9 9h1m4 0h1M9 13h1m4 0h1M10 21v-4h4v4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path></svg
+              ></span>
+              <div><strong>2025 → aujourd’hui</strong><span>BUT MMI · IUT de Lannion</span></div>
+            </div>
+            <div>
+              <span aria-hidden="true" class="path-icon"
+                ><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24">
+                  <path
+                    d="M4 19h16M6 19V8l6-4 6 4v11M9 11h6M9 15h6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path></svg
+              ></span>
+              <div><strong>2025</strong><span>Baccalauréat général · NSI / Physique-Chimie</span></div>
+            </div>
+            <div>
+              <span aria-hidden="true" class="path-icon"
+                ><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path
+                    d="M12 3c-2 3-2 6 0 9s2 6 0 9M3 12h18M5 6c3 2 5 4 7 6s4 4 7 6"
+                    stroke-linecap="round"
+                  ></path></svg
+              ></span>
+              <div><strong>Depuis 2024</strong><span>Arbitre départementale de basket</span></div>
+            </div>
+          </div>
+          <a class="text-link" download="" href="assets/CV_Chiara_Guégan.pdf"
+            >Mon parcours en détail <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section></template
+    >
+    <template id="detail-contact">
+      <section class="contact-sheet" id="contact" aria-labelledby="dialog-title">
+        <p class="eyebrow">Chiara Guégan · BUT MMI à Lannion</p>
+        <h2 id="dialog-title">Me contacter</h2>
+        <p class="contact-lead">
+          Une idée de projet ou une opportunité de stage en web design, en communication ou en UI/UX ?
+          Écris-moi, j’aimerais en savoir plus.
+        </p>
+        <a
+          class="contact-primary"
+          href="mailto:chiaraguegan@free.fr?subject=Parlons%20de%20votre%20projet"
+        >
+          <strong>M’écrire</strong><span>chiaraguegan@free.fr</span
+          ><span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="contact-actions">
+          <a
+            href="https://www.linkedin.com/in/chiara-guegan-01675b3b4"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Me retrouver sur LinkedIn <span aria-hidden="true">↗</span></a
+          >
+          <a href="assets/CV_Chiara_Guégan.pdf" download
+            >Télécharger mon CV <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <p class="contact-location">Lannion · Vannes · Bretagne</p>
       </section>
-    </div>
-    <p class="project-tools">Supports <span>Visuels · publications · calendrier de communication</span></p>
-  </template> <template id="detail-bonbons">
-    <div class="dialog-heading"><span class="eyebrow">SAE 203 / WEB &amp; UI/UX</span>
-      <h2 id="dialog-title">Les Bon-bons<span>.</span></h2>
-      <p>Un prototype de site pour un réseau de boutiques de confiserie, réalisé en binôme.</p>
-    </div>
-    <img alt="Page d’accueil du site Les Bon-bons avec son univers fruité et son logo de bonbon vert"
-      class="dialog-image dialog-site" src="assets/les-bonbons-site.png" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>Notre projet de BUT MMI consistait à imaginer et développer un site de confiserie. L’objectif : permettre aux
-          visiteurs de découvrir les boutiques et leurs produits, tout en prévoyant un espace pour que les gérants
-          suivent les stocks.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Définir l’univers visuel et les parcours des utilisateurs.</li>
-          <li>Concevoir les maquettes et la structure du site.</li>
-          <li>Développer les pages du catalogue, des boutiques et du panier.</li>
-          <li>Préparer les données et les pages de gestion des stocks.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Conception UI/UX, intégration web, organisation des données, développement PHP et JavaScript, et travail à
-          deux sur un prototype complet.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a appris à relier l’identité graphique d’une marque à des fonctionnalités concrètes, en pensant à
-          la fois aux clients et aux gérants.</p> <a class="text-link"
-          href="https://bon-bonscom-production.up.railway.app/page_catalogue1.php" rel="noopener noreferrer"
-          target="_blank">Visiter le site Les Bon-bons ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Figma · HTML · CSS · PHP · JavaScript · SQL</span></p>
-  </template> <template id="detail-novacook">
-    <div class="dialog-heading"><span class="eyebrow">SAE 202 / STRATÉGIE &amp; AUDIOVISUEL</span>
-      <h2 id="dialog-title">Novacook<span>.</span></h2>
-      <p>Une simulation d’entreprise devenue une publicité vidéo de 45 secondes.</p>
-    </div>
-    <video class="dialog-video" controls="" poster="assets/novacook-affiche.jpg" preload="metadata">
-      <source src="assets/novacook-publicite.mp4" type="video/mp4" />Votre navigateur ne prend pas en charge la lecture
-      de cette vidéo.
-    </video>
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>Pendant trois jours, nous avons dirigé des entreprises fictives dans un logiciel de simulation. Nous avons
-          pris des décisions sur le produit, son prix et sa communication selon les résultats et le budget disponible.
-          Nous avons ensuite choisi une année de cette simulation pour construire une campagne Novacook.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Analyser la cible et les décisions prises dans la simulation.</li>
-          <li>Choisir un message adapté au budget de communication.</li>
-          <li>Écrire et tourner une publicité sur deux jours.</li>
-          <li>Consacrer plusieurs heures au montage pour aboutir à un film d’environ 45 secondes.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Ma participation</h3>
-        <p>J’ai participé au projet collectif et joué dans la publicité. Le film relie l’idée d’un appareil de cuisine
-          simple à une histoire courte, du problème quotidien à son dénouement.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a montré comment une stratégie, des choix budgétaires et une production audiovisuelle peuvent
-          servir un même message. Le tournage et le montage ont demandé une coordination précise de l’équipe.</p>
-      </section>
-    </div>
-    <p class="project-tools">Format <span>Simulation d’entreprise · campagne · tournage · montage vidéo</span></p>
-  </template> <template id="detail-escape-game">
-    <div class="dialog-heading"><span class="eyebrow">PROJET DE PREMIÈRE / DÉCOUVERTE DU WEB</span>
-      <h2 id="dialog-title">Escape game informatique<span>.</span></h2>
-      <p>Un jeu en ligne créé en première pour apprendre les bases du HTML.</p>
-    </div>
-    <div aria-label="Visuel de l’escape game informatique" class="escape-preview escape-dialog-preview"><span
-        class="escape-preview-top">PROJET DE PREMIÈRE <span>HTML /
-          01</span></span><strong>ESCAPE<br /><em>GAME</em><span class="escape-cursor">_</span></strong><span
-        class="escape-preview-bottom">INFORMATIQUE <span>→ ENTRER DANS LE JEU</span></span></div>
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai réalisé cet escape game sur le thème de l’informatique quand j’étais en classe de première. C’était
-          l’occasion de découvrir comment construire un site et de mettre en pratique mes premières notions de HTML.</p>
-      </section>
-      <section>
-        <h3>Ce que j’ai travaillé</h3>
-        <p>La structure des pages, l’organisation du contenu et la manière de guider une personne dans une expérience
-          interactive sur le web.</p>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Comprendre les bases du HTML, donner une structure claire aux contenus et réfléchir au parcours de la
-          personne qui joue.</p>
-      </section>
-      <section>
-        <h3>Découvrir le projet</h3>
-        <p>Ce premier site montre mes débuts dans la création web.</p> <a class="text-link"
-          href="https://hilarious-profiterole-8f4a21.netlify.app/" rel="noopener noreferrer" target="_blank">Jouer à
-          l’escape game ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Premiers outils <span>HTML · organisation des pages · navigation</span></p>
-  </template>
-  <template id="detail-dithyrambos">
-    <div class="dialog-heading"><span class="eyebrow">GRAPHISME / IDENTITÉ VISUELLE</span>
-      <h2 id="dialog-title">Dithyrambos<span>.</span></h2>
-      <p>Un logo pour un projet autour des vins naturels.</p>
-    </div><img alt="Logo Dithyrambos en format vertical" class="dialog-image dialog-contained dialog-poster"
-      src="assets/logo-dithyrambos-vertical.png" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai réalisé un logo pour Dithyrambos, un projet autour des vins naturels. L’objectif était de créer une
-          identité visuelle reconnaissable, en associant l’univers du vin à une composition graphique originale et
-          expressive.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Analyser le nom et l’univers de la marque.</li>
-          <li>Rechercher des idées graphiques et typographiques.</li>
-          <li>Concevoir un symbole inspiré du vin et du verre.</li>
-          <li>Finaliser le logo avec une palette rouge, noire et blanche.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Concevoir une identité visuelle, travailler la typographie, associer des formes et des couleurs et créer un
-          logo identifiable.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a permis de développer ma créativité et de mieux comprendre comment traduire l’univers d’une
-          marque à travers un symbole graphique.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Création graphique · typographie · composition</span></p>
-  </template><template id="detail-pollution">
-    <div class="dialog-heading"><span class="eyebrow">DÉVELOPPEMENT WEB / PRÉSENTATION INTERACTIVE</span>
-      <h2 id="dialog-title">Pollution plastique<span>.</span></h2>
-      <p>Une présentation interactive sur la pollution plastique dans les océans.</p>
-    </div><img alt="Illustration du poisson et de la pollution marine" class="dialog-image dialog-contained"
-      src="assets/pollution-marine.png" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai développé une présentation interactive sur la pollution plastique dans les océans. L’objectif était
-          d’expliquer les origines et les conséquences de cette pollution à travers une expérience visuelle, animée et
-          accessible.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Rechercher et organiser les informations sur la pollution marine.</li>
-          <li>Définir les différentes parties de la présentation.</li>
-          <li>Concevoir les illustrations et les éléments graphiques.</li>
-          <li>Intégrer les contenus et les transitions avec Impress.js.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Structurer une présentation numérique, intégrer des animations, utiliser HTML, CSS et JavaScript et organiser
-          une narration visuelle.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a permis de découvrir une nouvelle manière de présenter des informations, en associant
-          développement web, animations et communication visuelle.</p>
-      </section>
-      <section>
-        <h3>Découvrir le projet</h3>
-        <p>Retrouvez le projet directement en ligne.</p><a class="text-link"
-          href="https://chiaraguegan.github.io/polution_marine_chiara_guegan/#/intro" rel="noopener noreferrer"
-          target="_blank">Visiter la présentation Pollution marine ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>HTML · CSS · JavaScript · Impress.js</span></p>
-  </template><template id="detail-depliant">
-    <div class="dialog-heading"><span class="eyebrow">GRAPHISME / COMMUNICATION PRINT</span>
-      <h2 id="dialog-title">Dépliant BUT MMI<span>.</span></h2>
-      <p>Un dépliant pour faire découvrir le BUT MMI de Lannion.</p>
-    </div>
-    <div class="dialog-gallery dialog-gallery-two"><img alt="Recto du dépliant BUT MMI"
-        src="assets/depliant-mmi-recto.png" /><img alt="Verso du dépliant BUT MMI"
-        src="assets/depliant-mmi-verso.png" /></div>
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai conçu un dépliant de présentation du BUT MMI de Lannion, destiné aux futurs étudiants et aux
-          partenaires. L’objectif était de valoriser la formation et ses débouchés à travers un support imprimé clair,
-          attractif et professionnel.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Analyser les contenus et les contraintes du dépliant.</li>
-          <li>Réaliser une maquette et organiser les six volets.</li>
-          <li>Définir une identité graphique et une hiérarchie visuelle.</li>
-          <li>Intégrer les textes, illustrations et photographies.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Concevoir une mise en page imprimée, hiérarchiser les informations, travailler les couleurs et la typographie
-          et respecter des contraintes techniques.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a appris à organiser une grande quantité d’informations sur un espace limité, tout en conservant
-          une identité visuelle cohérente.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Mise en page · typographie · infographie</span></p>
-  </template><template id="detail-arbres">
-    <div class="dialog-heading"><span class="eyebrow">DÉVELOPPEMENT WEB / INTÉGRATION</span>
-      <h2 id="dialog-title">Arbres remarquables<span>.</span></h2>
-      <p>Une carte interactive pour explorer les arbres remarquables des Côtes-d’Armor.</p>
-    </div><img alt="Capture de la carte des arbres remarquables" class="dialog-image dialog-contained"
-      src="assets/arbres-remarquables.png" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai développé une carte interactive présentant les arbres remarquables des Côtes-d’Armor. L’objectif était
-          de rendre des données géographiques accessibles et de permettre aux utilisateurs de découvrir les
-          caractéristiques de chaque arbre.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Récupérer les données des arbres depuis une API.</li>
-          <li>Créer la structure de la page en HTML et CSS.</li>
-          <li>Intégrer une carte interactive avec Leaflet.</li>
-          <li>Afficher les informations des arbres au clic sur les marqueurs.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Manipuler des données JSON, utiliser une API, intégrer une bibliothèque JavaScript et créer des interactions
-          avec les utilisateurs.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a permis de mieux comprendre l’utilisation des API et de développer mes compétences en JavaScript
-          à travers une application concrète.</p>
-      </section>
-      <section>
-        <h3>Découvrir le projet</h3>
-        <p>Retrouvez le projet directement en ligne.</p><a class="text-link"
-          href="https://chiaraguegan.github.io/projet_chiara_guegan/" rel="noopener noreferrer" target="_blank">Visiter
-          la carte des arbres remarquables ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>HTML · CSS · JavaScript · Leaflet · API</span></p>
-  </template><template id="detail-curiopop">
-    <div class="dialog-heading"><span class="eyebrow">WEB DESIGN / WORDPRESS / COMMUNICATION</span>
-      <h2 id="dialog-title">Curio Pop<span>.</span></h2>
-      <p>Un site WordPress pour découvrir la culture populaire et des sujets insolites.</p>
-    </div><img alt="Logo coloré Curio Pop" class="dialog-image dialog-contained" src="assets/curio-pop.png" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai participé à la création de Curio Pop, un site WordPress consacré à la culture populaire et aux sujets
-          insolites. L’objectif était de proposer un espace de découverte agréable, avec des contenus organisés en
-          différentes catégories.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Définir le concept et les thématiques du site.</li>
-          <li>Organiser les rubriques et la navigation.</li>
-          <li>Concevoir la présentation visuelle des pages.</li>
-          <li>Intégrer les contenus et personnaliser le site sur WordPress.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Utiliser WordPress, organiser une arborescence, structurer des contenus éditoriaux et concevoir une interface
-          adaptée à la lecture.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a permis de développer mes compétences sur WordPress et de mieux comprendre l'importance de
-          l'organisation des contenus dans un site éditorial.</p>
-      </section>
-      <section>
-        <h3>Découvrir le projet</h3>
-        <p>Retrouvez le projet directement en ligne.</p><a class="text-link" href="https://curiopop.wordpress.com/menu/"
-          rel="noopener noreferrer" target="_blank">Visiter Curio Pop ↗</a>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>WordPress · création de contenus · web design</span></p>
-  </template><template id="detail-science">
-    <div class="dialog-heading"><span class="eyebrow">GRAPHISME / INFOGRAPHIE / VULGARISATION</span>
-      <h2 id="dialog-title">La lumière et nos aliments<span>.</span></h2>
-      <p>Une affiche scientifique pour la Fête de la science 2026.</p>
-    </div><img alt="Affiche scientifique La lumière au service de nos aliments"
-      class="dialog-image dialog-contained dialog-poster dialog-dark" src="assets/affiche-science.png" />
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>J’ai réalisé une affiche pour la Fête de la science 2026 sur la spectroscopie d’absorption. L’objectif était
-          d’expliquer cette technique scientifique et ses applications alimentaires à travers un support visuel
-          accessible et attractif.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Rechercher et sélectionner les informations scientifiques.</li>
-          <li>Organiser les explications et les différentes étapes du phénomène.</li>
-          <li>Définir une identité graphique inspirée du spectre lumineux.</li>
-          <li>Intégrer les illustrations, schémas et textes explicatifs.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Vulgariser des informations complexes, créer une infographie, hiérarchiser les contenus et associer
-          illustrations et typographie.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a appris à transformer un sujet scientifique complexe en un support visuel compréhensible, tout
-          en développant mon sens de la composition graphique.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Infographie · mise en page · création visuelle</span></p>
-  </template><template id="detail-tregor-cinema">
-    <div class="dialog-heading"><span class="eyebrow">AUDIOVISUEL / STOP MOTION / COMMUNICATION</span>
-      <h2 id="dialog-title">Trégor Cinéma — Vœux 2027<span>.</span></h2>
-      <p>Une vidéo de vœux en stop motion imaginée pour l’association Trégor Cinéma.</p>
-    </div>
-    <video class="dialog-video" controls="" playsinline="" preload="metadata">
-      <source src="assets/video_stop_motion.mp4" type="video/mp4" />Votre navigateur ne prend pas en charge la lecture
-      de cette vidéo.
-    </video>
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>Dans le cadre d’un projet de BUT MMI, nous avons imaginé une vidéo de vœux pour Trégor Cinéma. L’objectif
-          était de souhaiter une bonne année 2027 aux partenaires et aux publics de l’association, avec un format
-          créatif adapté aux réseaux sociaux et à l’envoi par mail.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Analyser le brief, les valeurs et les publics de l’association.</li>
-          <li>Imaginer un concept et préparer le scénario ainsi que les éléments visuels.</li>
-          <li>Photographier les différentes étapes pour créer l’animation en stop motion.</li>
-          <li>Assembler les images et réaliser le montage de la vidéo de vœux.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Conception d’un concept audiovisuel, écriture d’un scénario, préparation d’un tournage, animation image par
-          image, montage vidéo et travail en équipe.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>Ce projet m’a permis d’explorer la technique du stop motion et de comprendre comment transmettre un message
-          de communication à travers une vidéo courte, tout en respectant l’identité d’une association.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Scénario · photographie · stop motion · montage vidéo</span></p>
-  </template>
-  <template id="detail-boco-lokko">
-    <div class="dialog-heading"><span class="eyebrow">AUDIOVISUEL / FILM D’ENTREPRISE / INTERVIEW</span>
-      <h2 id="dialog-title">Boco Lokko<span>.</span></h2>
-      <p>À Louannec, Marine Lucas nous raconte comment elle et son mari Fred préparent chaque matin les plats
-        que l’on retrouve dans leurs distributeurs.</p>
-    </div>
-    <video aria-label="Boco Lokko, entretien avec Marine Lucas" class="dialog-video" controls playsinline
-      poster="assets/boco_lokko.jpg" preload="metadata">
-      <source src="assets/boco_lokko.mp4" type="video/mp4" />
-      <a href="assets/boco_lokko.mp4">Télécharger la vidéo Boco Lokko</a>
-    </video>
-    <div class="project-story">
-      <section>
-        <h3>Contexte</h3>
-        <p>En deuxième année de BUT MMI à Lannion, nous avons réalisé à quatre un film de présentation pour
-          Boco Lokko. Notre objectif était de faire découvrir les deux activités de l’entreprise, les plats en
-          bocaux disponibles 24 h/24 et le service traiteur. J’ai tenu le rôle de journaliste et mené
-          l’interview de Marine Lucas dans sa cuisine.</p>
-      </section>
-      <section>
-        <h3>Étapes de travail</h3>
-        <ol>
-          <li>Définir avec l’équipe les moments du quotidien de Marine et Fred à montrer à l’écran.</li>
-          <li>Préparer les questions sur la création de Boco Lokko et le parcours d’un bocal jusqu’au distributeur.</li>
-          <li>Interviewer Marine et filmer la préparation des desserts et des plateaux apéritifs.</li>
-          <li>Monter les extraits de l’entretien en les associant aux gestes filmés en cuisine.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Compétences développées</h3>
-        <p>Préparer et conduire une interview, écouter les réponses pour adapter mes questions et choisir
-          les plans de coupe qui illustrent les propos de la personne interviewée.</p>
-      </section>
-      <section>
-        <h3>Bilan</h3>
-        <p>En demandant à Marine comment se déroule une matinée, j’ai découvert que le couple cuisine
-          pendant que ses enfants dorment encore, juste à côté. Ce détail m’a montré comment une question
-          sur un geste du quotidien peut faire ressortir l’histoire familiale derrière une entreprise.</p>
-      </section>
-    </div>
-    <p class="project-tools">Outils utilisés <span>Guide d’entretien · caméra · micro-cravate · perche</span></p>
-  </template>
-</body>
-
+    </template>
+  </body>
 </html>

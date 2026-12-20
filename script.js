@@ -1,57 +1,87 @@
-const menuToggle = document.querySelector('.menu-toggle');
-const navLinks = document.querySelector('.nav-links');
+const dialog = document.querySelector('#project-dialog');
+const content = document.querySelector('#dialog-content');
+const close = dialog.querySelector('.dialog-close');
+const back = dialog.querySelector('.gallery-back');
+const prints = document.querySelector('#project-prints');
+const categories = {
+  tout: 'Les ' + prints.content.children.length + ' projets',
+  web: 'Web',
+  graphisme: 'Graphisme',
+  audiovisuel: 'Audiovisuel',
+  communication: 'Communication',
+  voyages: 'Voyages'
+};
+let opener;
+let collection;
+let selectedProject;
 
-menuToggle.addEventListener('click', () => {
-  const open = menuToggle.getAttribute('aria-expanded') !== 'true';
-  menuToggle.setAttribute('aria-expanded', String(open));
-  menuToggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
-  navLinks.classList.toggle('open', open);
+function reveal(button) {
+  back.hidden = !selectedProject;
+  if (!dialog.open) {
+    opener = button;
+    dialog.showModal();
+  }
+  dialog.scrollTop = 0;
+  close.focus({ preventScroll: true });
+}
+
+function openCollection(category, button) {
+  const title = document.createElement('h2');
+  title.id = 'dialog-title';
+  title.className = 'collection-title';
+  title.textContent = categories[category];
+
+  const grid = document.createElement('div');
+  grid.className = 'collection-prints';
+  grid.dataset.collection = category;
+  for (const card of prints.content.children) {
+    if (category === 'tout' || card.dataset.category.split(/\s+/).includes(category)) {
+      grid.append(card.cloneNode(true));
+    }
+  }
+
+  collection = category;
+  const previousProject = selectedProject;
+  selectedProject = undefined;
+  content.replaceChildren(title, grid);
+  reveal(button);
+  if (previousProject) grid.querySelector('[data-project="' + previousProject + '"] button')?.focus();
+}
+
+function openDetail(id, button) {
+  const template = document.getElementById('detail-' + id);
+  if (!template) return;
+  selectedProject = button.closest('#dialog-content') ? id : undefined;
+  content.replaceChildren(template.content.cloneNode(true));
+  reveal(button);
+}
+
+document.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.dataset.collection) openCollection(button.dataset.collection, button);
+  if (button.dataset.panel) openDetail(button.dataset.panel, button);
+  if (button.matches('.project-open')) openDetail(button.closest('.project-card').dataset.project, button);
 });
 
-navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  navLinks.classList.remove('open');
-  menuToggle.setAttribute('aria-expanded', 'false');
-  menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
-}));
-
-const filters = [...document.querySelectorAll('.filter')];
-const projects = [...document.querySelectorAll('.project-card')];
-
-filters.forEach(button => button.addEventListener('click', () => {
-  filters.forEach(filter => {
-    const active = filter === button;
-    filter.classList.toggle('active', active);
-    filter.setAttribute('aria-pressed', String(active));
-  });
-  const category = button.dataset.filter;
-  projects.forEach(project => {
-    project.hidden = category !== 'tout' && !project.dataset.category.split(' ').includes(category);
-  });
-}));
-
-const dialog = document.querySelector('#project-dialog');
-const dialogContent = document.querySelector('#dialog-content');
-const closeButton = dialog.querySelector('.dialog-close');
-let lastTrigger = null;
-
-document.querySelectorAll('.project-open').forEach(button => button.addEventListener('click', () => {
-  const id = button.closest('.project-card').dataset.project;
-  const template = document.getElementById(`detail-${id}`);
-  if (!template) return;
-  lastTrigger = button;
-  dialogContent.replaceChildren(template.content.cloneNode(true));
-  dialog.showModal();
-  closeButton.focus();
-}));
-
-closeButton.addEventListener('click', () => dialog.close());
+back.addEventListener('click', () => openCollection(collection, opener));
+close.addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => {
   if (event.target === dialog) dialog.close();
 });
 dialog.addEventListener('close', () => {
-  const video = dialog.querySelector('video');
-  if (video) video.pause();
-  if (lastTrigger) lastTrigger.focus();
+  content.replaceChildren();
+  collection = undefined;
+  selectedProject = undefined;
+  opener?.focus({ preventScroll: true });
 });
 
-document.querySelector('#year').textContent = new Date().getFullYear();
+// Le retour du focus après fermeture ne doit pas agrandir les photos.
+for (const item of document.querySelectorAll('.fridge-collage button.photo-slot, .fridge-collage .wall-identity')) {
+  item.addEventListener('pointermove', event => {
+    if (event.pointerType === 'mouse') item.classList.add('contact-hover');
+  });
+  const reset = () => item.classList.remove('contact-hover');
+  item.addEventListener('pointerleave', reset);
+  item.addEventListener('click', reset);
+}
